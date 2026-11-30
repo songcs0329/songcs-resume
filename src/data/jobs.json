@@ -1,9 +1,586 @@
 {
   "meta": {
-    "last_collected": "2026-11-27",
-    "total": 240
+    "last_collected": "2026-11-30",
+    "total": 252
   },
   "jobs": [
+    {
+      "id": "atomers-fe-2026-11",
+      "company": "아토머스㈜",
+      "title": "개발자 통합 채용 - 웹 프론트엔드 개발",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50432821",
+      "location": "서울 강남구",
+      "exp": "경력",
+      "exp_min_years": null,
+      "posted_date": "2026-11-25",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "React/웹 FE 직군이나 스택·업무 상세 미기재",
+        "계약직(정규직 전환 가능)·50명 이하 소규모"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 중소기업, 자료 처리업",
+        "verdict": "웹 FE 단일 직무. 본문에 스택·업무 정보가 없어 적합도 판단 근거 부족",
+        "strengths": [
+          "웹 프론트엔드 직군"
+        ],
+        "gaps": [
+          "스택·업무 미기재",
+          "계약직 시작"
+        ],
+        "pass_odds": "중간",
+        "strategy": "지원 전 상세 업무·스택 확인 필요",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50432821"
+        ]
+      }
+    },
+    {
+      "id": "arkain-fe-2026-11",
+      "company": "㈜아캐인",
+      "title": "[ARKAiN] 프론트엔드 개발자",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440406",
+      "location": "서울 용산구",
+      "exp": "경력 2년↑",
+      "exp_min_years": 2,
+      "posted_date": "2026-11-26",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "미디어"
+      ],
+      "deadline": "2027-01-24",
+      "deadline_type": "date",
+      "deadline_label": "2027-01-24",
+      "process": [
+        "지원서 검토",
+        "1차 면접",
+        "2차 면접",
+        "최종합격"
+      ],
+      "process_confirmed": true,
+      "has_codingtest": "미확인",
+      "fit_score": 60,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "FE 경력 2년↑ 정규직, 본문에 스택 정보 없음",
+        "영상 콘텐츠 배급 업종 — 핵심 강점(결제·지도·SEO)과 연결 약함"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 영화·방송 배급업",
+        "verdict": "FE 단일 직무, 업무 상세 부족",
+        "strengths": [
+          "FE 경력 충분히 상회"
+        ],
+        "gaps": [
+          "스택·도메인 정보 부족"
+        ],
+        "pass_odds": "높음",
+        "strategy": "포트폴리오 중심 가볍게 지원 검토",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50440406"
+        ]
+      }
+    },
+    {
+      "id": "wooboo-fe-2026-11",
+      "company": "㈜우보재난시스템",
+      "title": "프론트엔드 개발자 모집",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429343",
+      "location": "경기 성남시",
+      "exp": "경력 3년↑",
+      "exp_min_years": 3,
+      "posted_date": "2026-11-25",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "재난·계측"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "FE 3년↑이나 스택·업무 미기재",
+        "재난·계측기기 제조 기반으로 이커머스·지도 강점과 거리"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 12년차",
+        "verdict": "FE 단일 직무, 상세 정보 부족",
+        "strengths": [
+          "경력 요건 충족"
+        ],
+        "gaps": [
+          "도메인 상이",
+          "스택 미확인"
+        ],
+        "pass_odds": "높음",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50429343"
+        ]
+      }
+    },
+    {
+      "id": "current-fe-2026-11",
+      "company": "커런트닷컴퍼니",
+      "title": "프론트엔드 개발자 채용",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421918",
+      "location": "서울 강남구 신사동",
+      "exp": "경력 3년+",
+      "exp_min_years": 3,
+      "posted_date": "2026-11-24",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "모바일·APP"
+      ],
+      "deadline": "2026-12-24",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-24",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 55,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "서비스 기획·디자인·개발 전천후 경험 우대 — 순수 FE와 거리",
+        "연봉 3,600만원 이상으로 경력 대비 낮음"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 벤처기업(비상장)",
+        "verdict": "FE 중심이나 기획 겸업 성격, 스킬에 Claude Code 언급",
+        "strengths": [
+          "모바일/APP 서비스 도메인"
+        ],
+        "gaps": [
+          "연봉 하방 낮음",
+          "기획 병행"
+        ],
+        "pass_odds": "높음",
+        "strategy": "연봉 협의 가능성 확인 후 판단",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50421918"
+        ]
+      }
+    },
+    {
+      "id": "webearsoft-fe-2026-11",
+      "company": "㈜위베어소프트",
+      "title": "API·인증서 관리 솔루션 프론트엔드 개발자 모집",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50304516",
+      "location": "서울 강남구 삼성동",
+      "exp": "경력 3년이상",
+      "exp_min_years": 3,
+      "posted_date": "2026-11-04",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "B2B 솔루션"
+      ],
+      "deadline": "2026-12-04",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-04",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 60,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "B2B 관리형 솔루션 FE — 커머스·결제 강점과 연결 약함",
+        "재택·유연근무 등 복지 양호"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 솔루션·SI",
+        "verdict": "FE 단일 직무, 스택 미기재",
+        "strengths": [
+          "재택/유연근무"
+        ],
+        "gaps": [
+          "B2B 도메인",
+          "스택 미기재"
+        ],
+        "pass_odds": "중간",
+        "strategy": "마감 임박(12/04) — 지원 시 서두를 것",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50304516"
+        ]
+      }
+    },
+    {
+      "id": "thesalt-fe-2026-11",
+      "company": "더솔트",
+      "title": "[경력] 프론트엔드 (웹,앱) 가능하신 분",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50255607",
+      "location": "서울 구로구",
+      "exp": "경력 2년이상",
+      "exp_min_years": 2,
+      "posted_date": "2026-10-28",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "앱"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 55,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "웹/앱 병행 요구로 FE 집중도 불명확",
+        "SI 성격 소규모 업체"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 솔루션·SI",
+        "verdict": "웹·앱 겸업 FE, 상세 부족",
+        "strengths": [
+          "상시채용"
+        ],
+        "gaps": [
+          "앱 병행",
+          "스택 미기재"
+        ],
+        "pass_odds": "높음",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50255607"
+        ]
+      }
+    },
+    {
+      "id": "swinners-fe-2026-11",
+      "company": "㈜에스위너스",
+      "title": "프론트엔드 개발자 채용",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50251137",
+      "location": "부산 해운대구",
+      "exp": "경력 3년이상",
+      "exp_min_years": 3,
+      "posted_date": "2026-10-27",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹"
+      ],
+      "deadline": "2026-12-26",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-26",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 55,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "FE 3년↑이나 스택·업무 미기재",
+        "부산 근무 — 지역 제약"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하, 응용 SW 개발",
+        "verdict": "FE 단일 직무, 상세 부족",
+        "strengths": [
+          "경력 충족"
+        ],
+        "gaps": [
+          "부산 근무",
+          "상세 정보 없음"
+        ],
+        "pass_odds": "높음",
+        "strategy": "근무지 조건 확인 필요",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50251137"
+        ]
+      }
+    },
+    {
+      "id": "libri-app-fe-2026-11",
+      "company": "리브리오",
+      "title": "앱/프론트엔드 개발자 채용",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411760",
+      "location": "서울 강남구 도곡동",
+      "exp": "경력 3년이상",
+      "exp_min_years": 3,
+      "posted_date": "2026-11-23",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "앱"
+      ],
+      "deadline": "2026-12-04",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-04",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 50,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "프론트/앱 겸업 — 앱 비중 불명",
+        "스택 미기재, 마감 임박"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 응용 SW",
+        "verdict": "FE·앱 혼합 직군, 앱 주축 가능성 있어 감점",
+        "strengths": [
+          "서울 근무"
+        ],
+        "gaps": [
+          "앱 비중 불명",
+          "정보 부족"
+        ],
+        "pass_odds": "중간",
+        "strategy": "앱 비중 확인 후 판단",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50411760"
+        ]
+      }
+    },
+    {
+      "id": "systemnova-fe-2026-11",
+      "company": "㈜시스템노바",
+      "title": "프론트엔드 엔지니어(Front-end Engineer)",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110554",
+      "location": "서울 강남구 역삼동",
+      "exp": "경력 5년이상",
+      "exp_min_years": 5,
+      "posted_date": "2026-11-02",
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹"
+      ],
+      "deadline": "2026-11-30",
+      "deadline_type": "date",
+      "deadline_label": "2026-11-30 (오늘 마감)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 62,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "FE 경력 5년↑ — 경력 수준 부합",
+        "마감일이 오늘(2026-11-30)이라 사실상 지원 어려움, 스택 미기재"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "50명 이하 비상장, 응용 SW",
+        "verdict": "FE 단일 직무, 상세 부족. 마감 당일",
+        "strengths": [
+          "5년↑ 경력 요건 부합"
+        ],
+        "gaps": [
+          "마감 당일",
+          "상세 없음"
+        ],
+        "pass_odds": "중간",
+        "strategy": "마감 확인 후 즉시 지원 가능할 때만",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50110554"
+        ]
+      }
+    },
+    {
+      "id": "petbox-fe-sr-2026-11",
+      "company": "(주)펫박스",
+      "title": "프론트엔드 개발자_5년 이상",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687035",
+      "location": "서울",
+      "exp": "경력 5년 이상",
+      "exp_min_years": 5,
+      "posted_date": null,
+      "first_seen": "2026-11-30",
+      "domains": [
+        "커머스",
+        "펫"
+      ],
+      "deadline": "2026-12-26",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-26 (D-29, 11/27 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 72,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "5년 이상 FE — 경력 부합, 펫 커머스 플랫폼으로 이커머스 강점과 연결 가능",
+        "본문에 스택·업무 상세 미확인(사람인 상단 UI 위주)"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자 정보 미확인",
+        "verdict": "FE 단일 직무. 커머스 도메인 연결 기대되나 본문 상세 미확인",
+        "strengths": [
+          "이커머스 도메인 가능성",
+          "5년+ 경력 부합"
+        ],
+        "gaps": [
+          "업무·스택 상세 미확인"
+        ],
+        "pass_odds": "중간",
+        "strategy": "커머스 결제·할인 경험 중심으로 지원",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687035"
+        ]
+      }
+    },
+    {
+      "id": "bioresearchai-fe-2026-11",
+      "company": "(주)바이오리서치에이아이",
+      "title": "Frontend Engineer 채용",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686173",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-11-30",
+      "domains": [
+        "웹",
+        "바이오·AI"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "채용시 마감",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 55,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "FE Engineer 포지션이나 본문 상세 미확인",
+        "바이오·AI 도메인 — 핵심 강점과 거리"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자 정보 미확인",
+        "verdict": "FE 단일 직무, 상세 부족",
+        "strengths": [
+          "FE 직군"
+        ],
+        "gaps": [
+          "상세 미확인",
+          "도메인 상이"
+        ],
+        "pass_odds": "중간",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686173"
+        ]
+      }
+    },
+    {
+      "id": "bestnetwork-sr-fe-2026-11",
+      "company": "베스트네트워크㈜",
+      "title": "시니어 프론트엔드 개발자 [국내 유명 모빌리티 플랫폼]",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681835",
+      "location": "미확인",
+      "exp": "시니어",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-11-30",
+      "domains": [
+        "모빌리티",
+        "플랫폼"
+      ],
+      "deadline": "2026-12-11",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-11 (D-14, 11/27 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 70,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "시니어 FE IC 포지션(관리 표기 없음), 모빌리티 플랫폼 서비스",
+        "본문 상세 미확인 — 마감 임박"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "국내 모빌리티 플랫폼, 투자정보 미확인",
+        "verdict": "시니어 FE IC, 관리직 표기 없음. 상세 미확인",
+        "strengths": [
+          "시니어 FE",
+          "플랫폼 서비스 경험 활용"
+        ],
+        "gaps": [
+          "상세 미확인",
+          "마감 임박"
+        ],
+        "pass_odds": "중간",
+        "strategy": "모바일 웹뷰·지도 경험 강조",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681835"
+        ]
+      }
+    },
     {
       "id": "mirinae-canvas-fe-2026-11",
       "company": "㈜미리디",
@@ -35,7 +612,7 @@
         "커머스·결제·지도 도메인과 직접 연관은 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "미리캔버스 운영 SaaS 기업, 301~500명 규모 (투자정보 미확인)",
         "verdict": "디자인 에디터 SaaS 프로덕트 FE — 후보 스택과 일치, 도메인은 다름",
@@ -84,7 +661,7 @@
         "공고 본문 상세 정보가 적어 판단 근거 제한적"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "포털·콘텐츠·커뮤니티 업종, 301~500명 (투자정보 미확인)",
         "verdict": "React 중심 FE — 상세 업무 미기재",
@@ -131,7 +708,7 @@
         "마감 임박(11/29)"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "솔루션·SI·CRM·ERP, 벤처기업, 51~300명 (투자정보 미확인)",
         "verdict": "웹 FE 경력직 — 스택 일치, 도메인 약함",
@@ -179,7 +756,7 @@
         "상세 업무 미기재"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "웹에이전시, 51~300명 (투자정보 미확인)",
         "verdict": "보험권 SI 프로젝트 FE — 고용형태 불명확",
@@ -225,7 +802,7 @@
         "주변기기 제조업 소속, 도메인 연관 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "주변기기 제조업, 비상장 51~300명 (투자정보 미확인)",
         "verdict": "시니어 FE — 상세 요건 미확인",
@@ -268,7 +845,7 @@
         "근무지 대전 표기"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "정보보안 벤처, 50명 이하 (투자정보 미확인)",
         "verdict": "프로덕트 FE — 근무지·도메인 확인 필요",

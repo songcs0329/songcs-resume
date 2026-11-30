@@ -1512,3 +1512,63 @@
 ### 넛지헬스케어㈜ - [캐시워크애즈] 프론트엔드개발 산업기능요원 모집
 
 - url: https://www.jobkorea.co.kr/Recruit/GI_Read/50315335
+
+### 아토머스㈜ - 개발자 통합 채용 - 웹 프론트엔드 개발
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50432821
+
+### ㈜아캐인 - [ARKAiN] 프론트엔드 개발자
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50440406
+
+### ㈜우보재난시스템 - (주)우보재난시스템 프론트엔드 개발자 모집
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50429343
+
+### 커런트닷컴퍼니 - 커런트닷컴퍼니 프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50421918
+
+### 수성엔지니어링 - 드론 기반 3D 지도 플랫폼 프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50055254
+
+### ㈜스킨서울랩 - [(주)스킨서울] 시니어 프론트엔드 엔지니어 (정규직)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50317760
+
+### ㈜위베어소프트 - API·인증서 관리 솔루션 프론트엔드 개발자 모집
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50304516
+
+### 더솔트 - [경력] (주)더솔트 프론트엔드 (웹,앱) 가능하신 분을 모집합니다.
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50255607
+
+### ㈜에스위너스 - 프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50251137
+
+### 리브리오 - 앱/프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50411760
+
+### ㈜시스템노바 - 프론트엔드 엔지니어(Front-end Engineer)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50110554
+
+### (주)로드맵 - (주)로드맵 풀스택 개발자 경력 채용 공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55689782
+
+### 주식회사 인메딕 - 주식회사 인메딕 소프트웨어 풀스택 개발자 신입·경력 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687743
+
+### (주)레브히트 - (레브히트) IT의 미래를 만드는 JAVA/JSP 웹개발자
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687593
+
+### (주)펫박스 - 프론트엔드 개발자_5년 이상
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687035
+
+### (주)펫박스 - 프론트엔드 개발자_1~4년
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687024
+
+### (주)바이오리서치에이아이 - 바이오리서치에이아이 Frontend Engineer 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686173
+
+### 이이넥서스 - [도쿄근무]프론트 엔지니어 모집(일본어 필수)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55685283
+
+### 아캐인(주) - [ARKAiN]프론트엔드 개발자(2년이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55682722
+
+### 베스트네트워크㈜ - 37. 시니어 프론트엔드 개발자 [국내 유명 모빌리티 플랫폼]
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681835
