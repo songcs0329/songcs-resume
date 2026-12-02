@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-02",
-    "total": 259
+    "total": 256
   },
   "jobs": [
     {
@@ -736,54 +736,6 @@
       }
     },
     {
-      "id": "libri-app-fe-2026-11",
-      "company": "리브리오",
-      "title": "앱/프론트엔드 개발자 채용",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411760",
-      "location": "서울 강남구 도곡동",
-      "exp": "경력 3년이상",
-      "exp_min_years": 3,
-      "posted_date": "2026-11-23",
-      "first_seen": "2026-11-30",
-      "domains": [
-        "웹",
-        "앱"
-      ],
-      "deadline": "2026-12-04",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-04",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 50,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "프론트/앱 겸업 — 앱 비중 불명",
-        "스택 미기재, 마감 임박"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "50명 이하 비상장, 응용 SW",
-        "verdict": "FE·앱 혼합 직군, 앱 주축 가능성 있어 감점",
-        "strengths": [
-          "서울 근무"
-        ],
-        "gaps": [
-          "앱 비중 불명",
-          "정보 부족"
-        ],
-        "pass_odds": "중간",
-        "strategy": "앱 비중 확인 후 판단",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50411760"
-        ]
-      }
-    },
-    {
       "id": "petbox-fe-sr-2026-11",
       "company": "(주)펫박스",
       "title": "프론트엔드 개발자_5년 이상",
@@ -1303,53 +1255,6 @@
       }
     },
     {
-      "id": "withsoft-nextjs-fe-2026-11",
-      "company": "위드소프트",
-      "title": "(경력) Next.js 프론트엔드 개발자 모집",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50393225",
-      "location": "서울 금천구 가산디지털1로 128",
-      "exp": "경력 (연차 미기재)",
-      "exp_min_years": null,
-      "posted_date": "2026-11-18",
-      "first_seen": "2026-11-25",
-      "domains": [
-        "웹"
-      ],
-      "deadline": "2027-01-17",
-      "deadline_type": "date",
-      "deadline_label": "2027-01-17 (채용 시 마감)",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 66,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "Next.js 스택 일치",
-        "정규직 수습 1개월 / 계약직 1개월 혼재 — 고용 조건 불명확"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "51~300명 응용 SW 기업",
-        "verdict": "Next.js FE, 상세 업무 미기재",
-        "strengths": [
-          "Next.js 경험"
-        ],
-        "gaps": [
-          "연차·업무 불명",
-          "고용형태 모호"
-        ],
-        "pass_odds": "중간",
-        "strategy": "고용형태 확인 후 지원",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50393225"
-        ]
-      }
-    },
-    {
       "id": "minigate-fe-fullstack-2026-11",
       "company": "㈜미니게이트",
       "title": "[미니게이트] 미래기술연구소 프론트엔드 풀스텍개발자 모집",
@@ -1441,52 +1346,6 @@
         "strategy": "우선순위 낮음",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50338343"
-        ]
-      }
-    },
-    {
-      "id": "mpunch-fe-2026-11",
-      "company": "㈜엠펀치",
-      "title": "프론트엔드 개발자 채용",
-      "level": "미들",
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50191467",
-      "location": "서울 마포구 매봉산로 37",
-      "exp": "경력 3년 이상",
-      "exp_min_years": 3,
-      "posted_date": "2026-10-18",
-      "first_seen": "2026-11-25",
-      "domains": [
-        "웹에이전시"
-      ],
-      "deadline": "2026-11-30",
-      "deadline_type": "date",
-      "deadline_label": "2026-11-30 (임박)",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 62,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "웹에이전시 — 주축 도메인(결제·지도·SEO) 연관 약함",
-        "마감 임박, 정규직/계약직 혼재"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "50명 이하 벤처, 웹에이전시",
-        "verdict": "에이전시 FE",
-        "strengths": [
-          "FE 경력"
-        ],
-        "gaps": [
-          "도메인 연관 약함"
-        ],
-        "pass_odds": "높음",
-        "strategy": "우선순위 낮음",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50191467"
         ]
       }
     },
