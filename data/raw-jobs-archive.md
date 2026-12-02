@@ -1572,3 +1572,63 @@
 
 ### 베스트네트워크㈜ - 37. 시니어 프론트엔드 개발자 [국내 유명 모빌리티 플랫폼]
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681835
+
+### ㈜디로그 - UX/UI 디자인 및 웹 프론트엔드 개발자 모집
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50256453
+
+### ㈜디스트릭트코리아 - [디스트릭트] 프론트엔드 엔지니어 (Web · App) 담당 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50446402
+
+### ㈜티피씨 - [티피씨/LIKEY] 웹 프론트엔드 개발자 (신입·주니어) 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50091744
+
+### 하이브랩 - [하이브랩] 프론트엔드 개발자 채용 (6년차 이상)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50372432
+
+### ㈜메드에이아이(MedAI) - 프론트엔드 엔지니어(의료기기SW·품질문서)  채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50259405
+
+### 슈어테크 주식회사 - [카슈어] 프론트엔드 개발자 (React / 경력 3년 이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705479
+
+### (주)넥스트런 - 풀스택 웹개발자를 모십니다(경력)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705250
+
+### (주)링콘 - (주)링콘 AI 활용 풀스택 개발자 경력 채용 공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704820
+
+### 슈어테크 주식회사 - [홈슈어] 풀스택 개발자 (React·Spring Boot / 경력 3년 이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704775
+
+### (주)차트 - 아트 플랫폼 풀스택 개발자 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704441
+
+### (주)코어솔루션 - [(주)코어솔루션] 시스템개발팀 풀스택 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704350
+
+### 베스트네트워크㈜ - 37. 시니어 프론트엔드 개발자 [국내 유명 모빌리티 플랫폼]
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702330
+
+### (주)인투씨엔에스 - B2B 동물병원 EMR 프론트엔드 개발자 (4~6년)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701739
+
+### (주)앰진 - (주)앰진 프론트엔드 신입·경력 채용공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701332
+
+### 주식회사 셈웨어 - [셈웨어] 풀스택 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701309
+
+### (주)카라바 - [카라바] 자사 수출 플랫폼 풀스택 개발자 (Next.js/Node) 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700708
+
+### 베스트네트워크㈜ - 38. 프론트엔드 개발자 (Senior) [국내 선도 모빌리티사]
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700575
+
+### 주식회사문그룹 - 대구 풀스택 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700151
+
+### (주)스카우트플랜 - 풀스택 개발(보험청구/심사프로그램)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699604
+
+### (주)한국법률데이터 - AI 활용 풀스택 개발자(PHP·Python·DB 설계·시스템 아키텍처)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699523
