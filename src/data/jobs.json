@@ -1,9 +1,403 @@
 {
   "meta": {
-    "last_collected": "2026-11-30",
-    "total": 250
+    "last_collected": "2026-12-02",
+    "total": 259
   },
   "jobs": [
+    {
+      "id": "districtkorea-fe-2026-12",
+      "company": "㈜디스트릭트코리아",
+      "title": "[디스트릭트] 프론트엔드 엔지니어 (Web · App) 담당 채용",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446402",
+      "location": "서울 강남구 삼성동",
+      "exp": "경력 6년 이상",
+      "exp_min_years": 6,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "웹",
+        "앱"
+      ],
+      "deadline": "2026-12-27",
+      "deadline_type": "date",
+      "deadline_label": "~12/27",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 60,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "경력 6년+ 조건 부합",
+        "미디어·디자인 업종이라 이커머스·결제 강점 연결 약함",
+        "상세 업무 본문 없음 — 인터랙티브/3D 비중 확인 필요"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "직책 감점 없음. 본문에 업무 상세가 없어 3D·WebGL 비중 미확인 — 지원 전 확인 필요",
+        "strengths": "경력 연차 부합",
+        "gaps": "업무 상세 불명, 업종 연관성 낮음",
+        "pass_odds": "중간",
+        "strategy": "지원 전 JD에서 WebGL/3D 비중 확인",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50446402"
+        ]
+      }
+    },
+    {
+      "id": "hivelab-fe-2026-12",
+      "company": "하이브랩",
+      "title": "[하이브랩] 프론트엔드 개발자 채용 (6년차 이상)",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50372432",
+      "location": "경기 성남시 분당구 삼평동",
+      "exp": "경력 6년 이상",
+      "exp_min_years": 6,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "웹에이전시"
+      ],
+      "deadline": "2026-12-16",
+      "deadline_type": "date",
+      "deadline_label": "~12/16",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "경력 6년+ 부합",
+        "웹에이전시 — GSAP·framer 등 인터랙션 위주로 커머스·결제 강점과 거리",
+        "판교 근무"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "스킬이 GSAP·framer·Lighthouse로 인터랙션·성능 중심 에이전시 FE",
+        "strengths": "SEO·성능(Lighthouse) 경험 연결",
+        "gaps": "에이전시 프로젝트성 업무, 도메인 연속성 낮음",
+        "pass_odds": "중간",
+        "strategy": "성능·SEO 개선 성과 중심으로 어필",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50372432"
+        ]
+      }
+    },
+    {
+      "id": "medai-fe-2026-12",
+      "company": "㈜메드에이아이(MedAI)",
+      "title": "프론트엔드 엔지니어(의료기기SW·품질문서)",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50259405",
+      "location": "서울 성북구 안암동",
+      "exp": "경력무관",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "의료",
+        "웹"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "경력무관·상시채용",
+        "의료기기 SW·품질문서 도메인 — 기존 강점과 거리",
+        "50명 이하 소규모"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "직책 감점 없음. 의료기기 문서화 비중 있는 소규모 팀",
+        "strengths": "FE 전반 경험",
+        "gaps": "도메인 불일치, 품질문서 업무 포함",
+        "pass_odds": "중간",
+        "strategy": "도메인 관심 있을 때만 지원",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50259405"
+        ]
+      }
+    },
+    {
+      "id": "surtech-carshure-2026-12",
+      "company": "슈어테크 주식회사",
+      "title": "[카슈어] 프론트엔드 개발자 (React / 경력 3년 이상)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705479",
+      "location": "미확인",
+      "exp": "경력 3년 이상",
+      "exp_min_years": 3,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "모빌리티",
+        "웹"
+      ],
+      "deadline": "2027-01-29",
+      "deadline_type": "date",
+      "deadline_label": "D-60 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 72,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "React 기반 FE — 스택 일치",
+        "경력 3년+ 조건이라 연차 여유",
+        "상세 본문 없어 결제·예약 플로우 여부는 미확인"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "직책 감점 없음. 공고 본문이 제목·마감 정보뿐이라 제목 기준으로 채점",
+        "strengths": "React 스택 일치",
+        "gaps": "상세 요건 미확인",
+        "pass_odds": "중간",
+        "strategy": "서비스 예약·결제 플로우 경험 연결",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705479"
+        ]
+      }
+    },
+    {
+      "id": "karava-fullstack-2026-12",
+      "company": "(주)카라바",
+      "title": "[카라바] 자사 수출 플랫폼 풀스택 개발자 (Next.js/Node) 채용",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700708",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "커머스",
+        "풀스택"
+      ],
+      "deadline": "2026-12-30",
+      "deadline_type": "date",
+      "deadline_label": "D-30 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 68,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "Next.js 스택 일치, 수출 커머스 플랫폼",
+        "BE 비중 있는 풀스택 가능성 — -10점 (FE 50~70% 추정)",
+        "결제·주문 플로우 경험 연결 가능"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "FE:BE 비중 본문 미확인 — Next.js/Node 스택으로 FE 50~70%로 추정, 보수적 -10점",
+        "strengths": "Next.js·커머스 경험",
+        "gaps": "BE(Node) 비중 불명",
+        "pass_odds": "중간",
+        "strategy": "결제·주문 플로우 성과로 어필, 면접 시 FE:BE 비중 확인",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700708"
+        ]
+      }
+    },
+    {
+      "id": "bestnetwork-37-senior-fe-2026-12",
+      "company": "베스트네트워크㈜",
+      "title": "37. 시니어 프론트엔드 개발자 [국내 유명 모빌리티 플랫폼]",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702330",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "모빌리티",
+        "지도"
+      ],
+      "deadline": "2026-12-15",
+      "deadline_type": "date",
+      "deadline_label": "D-15 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 76,
+      "fit_tier": "상",
+      "fit_reasons": [
+        "시니어 FE — 조직 관리 표기 없음, 감점 없음",
+        "모빌리티 플랫폼 — 지도·웹뷰 경험과 연결 가능",
+        "헤드헌팅성 공고일 가능성 — 회사 정보 제한적"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "시니어 IC 포지션으로 보임. 본문 정보 제한적이라 제목 기준 채점",
+        "strengths": "시니어 FE, 모빌리티 도메인에 지도 경험 연결",
+        "gaps": "원 회사 미공개, 상세 요건 미확인",
+        "pass_odds": "중간",
+        "strategy": "지도·웹뷰 하이브리드 경험 강조",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702330"
+        ]
+      }
+    },
+    {
+      "id": "bestnetwork-38-senior-fe-2026-12",
+      "company": "베스트네트워크㈜",
+      "title": "38. 프론트엔드 개발자 (Senior) [국내 선도 모빌리티사]",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700575",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "모빌리티",
+        "지도"
+      ],
+      "deadline": "2026-12-15",
+      "deadline_type": "date",
+      "deadline_label": "D-15 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 75,
+      "fit_tier": "상",
+      "fit_reasons": [
+        "시니어 FE — 감점 없음",
+        "모빌리티 — 지도·웹뷰 경험과 연결 가능",
+        "37번 공고와 별개 포지션일 수 있음, 상세 미확인"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "시니어 IC 포지션으로 보임. 본문 정보 제한적이라 제목 기준 채점",
+        "strengths": "시니어 FE, 지도 경험",
+        "gaps": "원 회사 미공개",
+        "pass_odds": "중간",
+        "strategy": "37번과 함께 문의해 포지션 차이 확인",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700575"
+        ]
+      }
+    },
+    {
+      "id": "intocns-vet-emr-fe-2026-12",
+      "company": "(주)인투씨엔에스",
+      "title": "B2B 동물병원 EMR 프론트엔드 개발자 (4~6년)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701739",
+      "location": "미확인",
+      "exp": "4~6년",
+      "exp_min_years": 4,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "B2B",
+        "의료"
+      ],
+      "deadline": "2026-12-30",
+      "deadline_type": "date",
+      "deadline_label": "D-30 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 66,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "경력 4~6년 — 연차 범위 부합",
+        "B2B EMR 도메인 — 커머스·결제 강점과 거리",
+        "FE 전담 포지션"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "직책 감점 없음. FE 전담",
+        "strengths": "FE 전담, 연차 적합",
+        "gaps": "도메인 불일치",
+        "pass_odds": "중간",
+        "strategy": "복잡한 폼·데이터 UI 경험으로 어필",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701739"
+        ]
+      }
+    },
+    {
+      "id": "amgene-fe-2026-12",
+      "company": "(주)앰진",
+      "title": "(주)앰진 프론트엔드 신입·경력 채용공고",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701332",
+      "location": "미확인",
+      "exp": "신입·경력",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-02",
+      "domains": [
+        "웹"
+      ],
+      "deadline": "2026-12-07",
+      "deadline_type": "date",
+      "deadline_label": "D-7 (11/30 기준)",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 52,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "신입·경력 혼합 채용 — 시니어 포지션 아님",
+        "상세 본문 없음",
+        "마감 임박"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
+        "verdict": "신입 포함 공고라 시니어 기대치와 낮은 정합",
+        "strengths": "FE 일반",
+        "gaps": "연차 레벨 불일치",
+        "pass_odds": "낮음",
+        "strategy": "지원 우선순위 낮음",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701332"
+        ]
+      }
+    },
     {
       "id": "atomers-fe-2026-11",
       "company": "아토머스㈜",
@@ -33,7 +427,7 @@
         "계약직(정규직 전환 가능)·50명 이하 소규모"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 중소기업, 자료 처리업",
         "verdict": "웹 FE 단일 직무. 본문에 스택·업무 정보가 없어 적합도 판단 근거 부족",
@@ -86,7 +480,7 @@
         "영상 콘텐츠 배급 업종 — 핵심 강점(결제·지도·SEO)과 연결 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 비상장, 영화·방송 배급업",
         "verdict": "FE 단일 직무, 업무 상세 부족",
@@ -133,7 +527,7 @@
         "재난·계측기기 제조 기반으로 이커머스·지도 강점과 거리"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 비상장, 12년차",
         "verdict": "FE 단일 직무, 상세 정보 부족",
@@ -181,7 +575,7 @@
         "연봉 3,600만원 이상으로 경력 대비 낮음"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 벤처기업(비상장)",
         "verdict": "FE 중심이나 기획 겸업 성격, 스킬에 Claude Code 언급",
@@ -228,7 +622,7 @@
         "재택·유연근무 등 복지 양호"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 비상장, 솔루션·SI",
         "verdict": "FE 단일 직무, 스택 미기재",
@@ -276,7 +670,7 @@
         "SI 성격 소규모 업체"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 비상장, 솔루션·SI",
         "verdict": "웹·앱 겸업 FE, 상세 부족",
@@ -323,7 +717,7 @@
         "부산 근무 — 지역 제약"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하, 응용 SW 개발",
         "verdict": "FE 단일 직무, 상세 부족",
@@ -371,7 +765,7 @@
         "스택 미기재, 마감 임박"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "50명 이하 비상장, 응용 SW",
         "verdict": "FE·앱 혼합 직군, 앱 주축 가능성 있어 감점",
@@ -419,7 +813,7 @@
         "본문에 스택·업무 상세 미확인(사람인 상단 UI 위주)"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "투자 정보 미확인",
         "verdict": "FE 단일 직무. 커머스 도메인 연결 기대되나 본문 상세 미확인",
@@ -467,7 +861,7 @@
         "바이오·AI 도메인 — 핵심 강점과 거리"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "투자 정보 미확인",
         "verdict": "FE 단일 직무, 상세 부족",
@@ -515,7 +909,7 @@
         "본문 상세 미확인 — 마감 임박"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "국내 모빌리티 플랫폼, 투자정보 미확인",
         "verdict": "시니어 FE IC, 관리직 표기 없음. 상세 미확인",
