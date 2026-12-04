@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-04",
-    "total": 258
+    "total": 256
   },
   "jobs": [
     {
@@ -595,54 +595,6 @@
         "strategy": "포트폴리오 중심 가볍게 지원 검토",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50440406"
-        ]
-      }
-    },
-    {
-      "id": "wooboo-fe-2026-11",
-      "company": "㈜우보재난시스템",
-      "title": "프론트엔드 개발자 모집",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429343",
-      "location": "경기 성남시",
-      "exp": "경력 3년↑",
-      "exp_min_years": 3,
-      "posted_date": "2026-11-25",
-      "first_seen": "2026-11-30",
-      "domains": [
-        "웹",
-        "재난·계측"
-      ],
-      "deadline": null,
-      "deadline_type": "rolling",
-      "deadline_label": "상시채용",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 58,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "FE 3년↑이나 스택·업무 미기재",
-        "재난·계측기기 제조 기반으로 이커머스·지도 강점과 거리"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "50명 이하 비상장, 12년차",
-        "verdict": "FE 단일 직무, 상세 정보 부족",
-        "strengths": [
-          "경력 요건 충족"
-        ],
-        "gaps": [
-          "도메인 상이",
-          "스택 미확인"
-        ],
-        "pass_odds": "높음",
-        "strategy": "우선순위 낮음",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50429343"
         ]
       }
     },
@@ -4774,53 +4726,6 @@
         ],
         "pass_odds": "중간",
         "strategy": "서비스 운영 전반 경험과 빠른 MVP 구현 역량을 강조",
-        "sources": []
-      }
-    },
-    {
-      "id": "cdri-fe-2026-10",
-      "company": "씨디알아이(CDRI)",
-      "title": "프론트엔드 개발자",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "wanted",
-      "url": "https://www.wanted.co.kr/wd/391206",
-      "location": "서울 강남구",
-      "exp": "경력 3-10년",
-      "exp_min_years": 3,
-      "posted_date": null,
-      "first_seen": "2026-10-09",
-      "domains": [
-        "B2B SaaS",
-        "데이터시각화"
-      ],
-      "deadline": null,
-      "deadline_type": "unknown",
-      "deadline_label": null,
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 69,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "순수 FE 역할, 직책/풀스택 감점 없음",
-        "데이터 집약적 관리자 UI 개발 경험과 부합 가능",
-        "화장품 규제 도메인은 생소하나 B2B 플랫폼 UI 경험 전이 가능"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "화장품 인증 자동화 AI 스타트업, 1800+ 고객사, 연 100%+ 매출 성장, 약 140명",
-        "verdict": "플랫폼팀 소속 순수 FE, 관리자/운영 UI 중심 — 커머스 어드민 UI 경험 전이 가능",
-        "strengths": [
-          "데이터 모델/디자인시스템 구축 경험 활용 가능"
-        ],
-        "gaps": [
-          "화장품 규제 도메인 전문성 없음",
-          "투자 정보 확인 불가"
-        ],
-        "pass_odds": "중간",
-        "strategy": "복잡한 데이터 테이블/대시보드 UI 설계 경험 강조",
         "sources": []
       }
     },
