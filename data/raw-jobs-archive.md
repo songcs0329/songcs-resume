@@ -1632,3 +1632,63 @@
 
 ### (주)한국법률데이터 - AI 활용 풀스택 개발자(PHP·Python·DB 설계·시스템 아키텍처)
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699523
+### ㈜현대홈쇼핑 - 현대홈쇼핑 12월 경력직(프론트엔드 개발자) 채용공고
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50473915
+
+### ㈜투비소프트 - [투비소프트] 자사 이커머스 쇼핑몰 프론트엔드 개발 경력직 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50471408
+
+### ㈜링캠 - 프론트엔드 개발자 (Next.js)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50459638
+
+### ㈜엑스바이브 - [XVIVE] 인터랙티브 프론트엔드 개발자
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50474048
+
+### 아이디벨 - 프론트엔드 개발자
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50454335
+
+### 슈퍼브이 - SI/SM 프론트엔드 REACT 개발
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50474558
+
+### ㈜디오 - (주)디오 AX 플랫폼 프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50453638
+
+### ㈜인투씨엔에스 - B2B 동물병원 EMR 프론트엔드 개발자 (4-6년)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50451227
+
+### (주)키스템프그룹 - [강남/정규직/복리후생上] 유명 기업 웹 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735710
+
+### ds소프트 - 웹개발자 경력직 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734478
+
+### (주)솔로몬텍 - [솔로몬텍] MES 업무 FrontEnd 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734274
+
+### 유니원아이앤씨(주) - [웹 개발자 경력 채용] React · Java(Spring Boot)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733663
+
+### (주)론픽 - [론픽] 풀스택 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733163
+
+### (주)투비소프트 - [투비소프트] 자사 이커머스 쇼핑몰 프론트엔드 개발 경력직채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731597
+
+### 에이아이어드바이저리그룹(AAG) - [AAG] AI서비스 웹 개발자 채용 - 정규직/3년
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55724047
+
+### (주)스테이지 - [(주)스테이지 본사] 풀스택 개발 인력 경력 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722252
+
+### (주)엔비코리아 - (주)엔비코리아에서 이커머스 풀스택 개발자를 찾고 있어요
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721351
+
+### (주)노리앤드 - (주)노리앤드 웹 풀스택 이커머스/오픈마켓 PG결제 및 정산 개발
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720666
+
+### (주)코어스택 - [ 세종시 공공 분야 - SM ]  풀 스택 웹 개발자 구인
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720039
+
+### (주)벤디트 - 숙박업 1위 서비스, Full Stack 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719825
+
