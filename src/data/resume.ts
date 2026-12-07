@@ -41,6 +41,7 @@ export const summary = [
   '결제·할인 로직 안정화 및 PG 연동으로 CVR 14.27% 향상',
   'SEO 최적화 및 GA4 행동 데이터 계측으로 CTR 11.3%, 조과 마커 클릭 42만+건 기록',
   '웹/웹뷰 분기 인증 플로우 설계 및 앱-웹 간 상태 동기화 구현',
+  'AI 도구로 저장소 규칙과 역할별 에이전트를 만들어 실무 리팩토링에 활용하고, 프론트엔드에서 서버·자동화까지 직접 완성',
 ];
 
 export const skills = [
@@ -65,12 +66,12 @@ export const skills = [
       { label: 'Styled-components', color: '#DB7093', icon: 'styledcomponents' },
       { label: 'shadcn/ui', color: '#111827', icon: 'shadcnui' },
       { label: 'Redux', color: '#764ABC', icon: 'redux' },
+      { label: 'Vuex', color: '#41B883' },
       { label: 'Zustand', color: '#7C5C4A' },
       { label: 'TanStack Query', color: '#FF4154', icon: 'reactquery' },
       { label: 'SWR', color: '#111827', icon: 'swr' },
       { label: 'React Hook Form', color: '#EC5990', icon: 'reacthookform' },
       { label: 'Zod', color: '#3E67B1', icon: 'zod' },
-      { label: 'Storybook', color: '#FF4785', icon: 'storybook' },
     ],
   },
   {
@@ -80,6 +81,15 @@ export const skills = [
       { label: 'REST API(Axios)', color: '#5A29E4', icon: 'axios' },
       { label: 'GraphQL(Apollo Client)', color: '#311C87', icon: 'apollographql' },
       { label: 'SEO', color: '#0F766E' },
+    ],
+  },
+  {
+    category: 'AI',
+    items: [
+      { label: 'Claude Code', color: '#D97757', icon: 'claude' },
+      { label: 'Codex', color: '#412991' },
+      { label: 'Claude API', color: '#D97757', icon: 'anthropic' },
+      { label: 'Gemini API', color: '#8E75B2', icon: 'googlegemini' },
     ],
   },
 ];
@@ -145,7 +155,7 @@ export const experiences: Experience[] = [
       {
         title: 'NUGU (일본 패션 이커머스 서비스) 운영 이슈 대응',
         points: [
-          '검색 결과 페이지(브랜드·디렉터·앰버서더·기획전) UI를 개발하고 Amplitude 기반 클릭 이벤트 수집 로직을 설계하여 배포 후 데이터 분석이 가능하도록 준비했습니다.',
+          '검색 결과 페이지(브랜드·디렉터·앰버서더·기획전) UI를 개발하고 클릭 이벤트 수집 로직을 설계하여 배포 후 데이터 분석이 가능하도록 준비했습니다.',
           '카테고리 미노출 이슈를 분석하고 백엔드 팀과 협업하여 새로운 API 명세를 설계했습니다. 카테고리 분리 로직 및 성별 기반 필터링을 구현하여 중복 노출 문제를 해결했습니다.',
           '어드민 일본어 번역 누락 개선, 배송 기간 우선순위 노출 로직 개선 등 다양한 운영 이슈를 신속하게 대응했습니다.',
         ],
@@ -232,6 +242,8 @@ export const experiences: Experience[] = [
         title: '스마트피싱보호',
         points: [
           'Vue2에서 React로 마이그레이션하며 홈페이지를 리뉴얼하고 부가 서비스 웹뷰 콘텐츠 페이지를 개편했습니다.',
+          '가입·해지 플로우를 약관 동의, 인증 타이머, 캡챠, 입력값 검증 단위로 재구성하고 QA 이슈와 기획 변경을 반영했습니다.',
+          'API 호출을 TanStack Query 기반 커스텀 훅으로 정리해 데이터 조회 방식을 통일했습니다.',
         ],
       },
       {
@@ -243,11 +255,16 @@ export const experiences: Experience[] = [
         points: [
           '데스크탑/모바일 적응형 홈페이지를 리뉴얼하고 서비스 페이지에 비가입자 기능을 추가 개발했습니다.',
           '구글 지도에서 네이버 지도 API로 전환하여 개발 비용을 절감했습니다.',
+          '분실 알림과 회수 요청(문자·전화 발송, 발신 완료 팝업) 화면을 개발했습니다.',
+          '네이버 서치어드바이저 등록과 오픈그래프·메타 태그를 적용했습니다.',
         ],
       },
       {
         title: '웹가입 페이지 개편',
-        points: ['웹가입 페이지 UI를 개편하고 관리자 페이지 내 UI 등록 기능을 개발하여 서비스 운영 편의성을 높였습니다.'],
+        points: [
+          '웹가입 페이지 UI를 개편하고 관리자 페이지 내 UI 등록 기능을 개발하여 서비스 운영 편의성을 높였습니다.',
+          'Vuex 스토어를 모듈화하고 URL 파라미터별로 제휴사 UI가 적용되도록 해 새 가입창 타입(PC 포함)을 추가할 수 있게 했습니다.',
+        ],
       },
     ],
   },
