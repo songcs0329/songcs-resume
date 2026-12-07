@@ -28,8 +28,9 @@ function Portfolio() {
             실무 사례와 사이드 프로젝트
           </h1>
           <p className="mt-5 max-w-3xl text-lg font-medium leading-8 text-zinc-700">
-            결제·예약·지도 서비스에서 마주한 문제를 어떻게 판단하고 풀었는지 실무 사례로 정리했습니다. 실무에서 다루기
-            어려운 기술은 사이드 프로젝트로 직접 설계·구현하며 범위를 넓히고 있습니다.
+            결제·예약·지도 서비스에서 마주한 문제를 어떻게 판단하고 풀었는지, 그리고 AI를 개발 환경에 어떻게 녹였는지
+            실무 사례로 정리했습니다. 실무에서 다루기 어려운 기술은 사이드 프로젝트로 직접 설계·구현하며 범위를 넓히고
+            있습니다.
           </p>
         </section>
 
@@ -76,7 +77,8 @@ function Portfolio() {
 
         <Section title="사이드 프로젝트" eyebrow="Side Projects">
           <p className="mb-6 max-w-3xl text-sm leading-7 text-zinc-700">
-            프론트엔드 설계와 구현은 직접 담당했고, 서버(NestJS)는 AI 도구를 활용해 구축했습니다. 기여 범위는
+            구조와 판단은 직접 정하고 구현에 AI를 활용해 프론트엔드에서 서버까지 완성했습니다. 사람이 개입하지 않아도
+            주기적으로 도는 AI 자동화 2건(일일 단편소설 생성, 채용 공고 큐레이션)도 함께 운영합니다. 기여 범위는
             프로젝트마다 따로 적었습니다.
           </p>
           <div className="grid gap-6">
