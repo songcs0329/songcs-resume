@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-07",
-    "total": 263
+    "total": 260
   },
   "jobs": [
     {
@@ -950,53 +950,6 @@
       }
     },
     {
-      "id": "webearsoft-fe-2026-11",
-      "company": "㈜위베어소프트",
-      "title": "API·인증서 관리 솔루션 프론트엔드 개발자 모집",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50304516",
-      "location": "서울 강남구 삼성동",
-      "exp": "경력 3년이상",
-      "exp_min_years": 3,
-      "posted_date": "2026-11-04",
-      "first_seen": "2026-11-30",
-      "domains": [
-        "B2B 솔루션"
-      ],
-      "deadline": "2026-12-04",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-04",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 60,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "B2B 관리형 솔루션 FE — 커머스·결제 강점과 연결 약함",
-        "재택·유연근무 등 복지 양호"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "50명 이하 비상장, 솔루션·SI",
-        "verdict": "FE 단일 직무, 스택 미기재",
-        "strengths": [
-          "재택/유연근무"
-        ],
-        "gaps": [
-          "B2B 도메인",
-          "스택 미기재"
-        ],
-        "pass_odds": "중간",
-        "strategy": "마감 임박(12/04) — 지원 시 서두를 것",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50304516"
-        ]
-      }
-    },
-    {
       "id": "thesalt-fe-2026-11",
       "company": "더솔트",
       "title": "[경력] 프론트엔드 (웹,앱) 가능하신 분",
@@ -1334,55 +1287,6 @@
       }
     },
     {
-      "id": "fuse-insurance-react-2026-12",
-      "company": "㈜퓨즈",
-      "title": "보험권 프론트엔드 개발자 모집(React)",
-      "level": "시니어",
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50304847",
-      "location": "서울 강남구",
-      "exp": "6년 이상",
-      "exp_min_years": 6,
-      "posted_date": "2026-11-04",
-      "first_seen": "2026-11-27",
-      "domains": [
-        "핀테크",
-        "보험"
-      ],
-      "deadline": "2026-12-04",
-      "deadline_type": "date",
-      "deadline_label": "~2026.12.04",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 62,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "React 6년+ 경력 부합, 금융 도메인 결제 경험 일부 연관",
-        "웹에이전시 SI형 프로젝트, 고용형태 정규직·계약직·프리랜서 혼재",
-        "상세 업무 미기재"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "웹에이전시, 51~300명 (투자정보 미확인)",
-        "verdict": "보험권 SI 프로젝트 FE — 고용형태 불명확",
-        "strengths": [
-          "React 경력"
-        ],
-        "gaps": [
-          "에이전시 SI 성격",
-          "고용형태 혼재"
-        ],
-        "pass_odds": "중간",
-        "strategy": "고용형태 확인 후 지원 판단",
-        "sources": [
-          "잡코리아 공고"
-        ]
-      }
-    },
-    {
       "id": "beaverworks-senior-fe-2026-11",
       "company": "㈜비버웍스",
       "title": "프론트엔드 개발자 (시니어)",
@@ -1702,53 +1606,6 @@
         "strategy": "우선순위 낮음",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50338343"
-        ]
-      }
-    },
-    {
-      "id": "comtus-web-fe-2026-11",
-      "company": "㈜컴투스",
-      "title": "[컴투스] 웹 프론트엔드 개발자 (계약직/3년 이상)",
-      "level": "미들",
-      "scale": "코스닥 상장 (상장사 → 문샷)",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50120542",
-      "location": "서울 금천구 가산디지털1로 131",
-      "exp": "경력 3년 이상",
-      "exp_min_years": 3,
-      "posted_date": "2026-10-07",
-      "first_seen": "2026-11-25",
-      "domains": [
-        "게임"
-      ],
-      "deadline": "2026-12-06",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-06 (채용 시 마감)",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 58,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "6개월 계약직 — 커리어 연속성 감점",
-        "게임사 웹 FE (게임 클라이언트 아님), 도메인 연관 약함"
-      ],
-      "tier": "문샷",
-      "is_new": false,
-      "brief": {
-        "company_status": "코스닥 상장 게임사",
-        "verdict": "6개월 계약직",
-        "strengths": [
-          "상장사 이력"
-        ],
-        "gaps": [
-          "단기 계약",
-          "도메인"
-        ],
-        "pass_odds": "높음",
-        "strategy": "우선순위 낮음",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50120542"
         ]
       }
     },
