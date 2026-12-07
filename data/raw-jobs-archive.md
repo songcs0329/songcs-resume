@@ -1692,3 +1692,63 @@
 ### (주)벤디트 - 숙박업 1위 서비스, Full Stack 채용
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719825
 
+
+### ㈜웅진씽크빅 - [프리랜서] 프론트엔드 개발자 경력채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50480607
+
+### 온브릭스 주식회사 - [프레쉬플로우] 프론트엔드 개발자
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50477700
+
+### 차봇인슈어런스(주) - [남양주]차봇인슈어런스[FrontEnd]사내시스템 개발 및 유지보수
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759455
+
+### 서울거래(주) - [서울거래] 신생 증권사(OTC) - 프론트엔드 UI/UX 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759044
+
+### 케이씨안전기술(주) - (계약직) 풀스택 개발자 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758166
+
+### 스콘에이아이(주) - AI 통역 서비스 - 온사이트 프론트엔드 개발자
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757246
+
+### 주식회사 스카이벤처스 - [스카이벤처스] Full-stack Engineer (React / Java)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756734
+
+### (주)디지털스퀘어 - 디지털스퀘어 웹(Full stack)개발자 채용 (신입/경력)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755339
+
+### 링크너드(주) - [천안/아산] 제조업 프론트엔드 개발자 모집(경력 5년 이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55749968
+
+### 비앤에프테크놀로지(주) - [시차출퇴근제] Front-End Developer 경력 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747470
+
+### (주)비스툴 - 3D 클라이언트 개발자(프론트엔드) 채용 공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747367
+
+### (주)바른반려연구소 - (주)바른반려연구소에서 AI 활용 웹 개발자를 찾아요
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746991
+
+### 송암시스콤(주) - 프론트엔드개발자 경력
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746549
+
+### 원웨이영어태권도 - [울산]신규 교육 플랫폼 초기 개발을 함께할 풀스택 개발자 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746159
+
+### (주)비스텔리젼스 - Full Stack Engineer (FSE)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745623
+
+### (주)동수원리케이온 - [인사·급여 SaaS] 풀스택 개발자 (신입~3년)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745206
+
+### (주)페이크아이즈 - 웹 풀스택 & 서버 개발자 1명 (Web Full-Stack & Server SWE)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744186
+
+### 링크투어스(주) - JAVA(풀스택) 중/고급 개발자 채용  경기 시흥 근무
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743922
+
+### (주)비스텔리젼스 - [비스텔리젼스] Full Stack Engineer (FSE) 상시 채용 件
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743485
+
+### (주)로비고스 - [(주) 로비고스] 모바일 앱 기반 풀스택 엔지니어 경력 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743196
