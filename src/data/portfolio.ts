@@ -152,6 +152,36 @@ export const companyCases: CompanyCase[] = [
       'GraphQL(Apollo Client)',
     ),
   },
+  {
+    company: '어바웃피싱',
+    period: '2026.02 ~ 현재',
+    title: 'AI 기반 개발 환경 구축',
+    summary:
+      '예약 운영 CMS와 예약 파트너 관리 웹앱에 AI 작업 규칙과 역할별 에이전트를 만들어 레거시 리팩토링에 활용했습니다. AI에 맡긴 작업이 저장소 규칙을 지키고 기존 동작을 바꾸지 않게 하는 데 초점을 두었습니다.',
+    problem: [
+      '레거시 화면과 전역 CSS가 섞인 저장소라 AI에 작업을 맡기면 저장소 규칙을 어기거나 화면 동작이 바뀌는 일이 생겼습니다.',
+      '에이전트가 없는 명령을 실행하거나 에러 없이 무시되는 스타일 실수를 반복했습니다.',
+      '타입 오류 36건이 기준선으로 남아 있어 새로 생긴 오류와 기존 오류를 구분하기 어려웠습니다.',
+    ],
+    did: [
+      'CLAUDE.md와 AGENTS.md에 3계층 데이터 구조, React Query 규칙, 레거시 CSS와의 충돌 지점을 정리해 Claude Code와 Codex가 같은 기준으로 작업하게 했습니다.',
+      '에이전트가 반복해서 틀린 지점을 확인될 때마다 규칙에 추가했습니다. (없는 명령 실행, tw- 접두어 누락으로 스타일이 무시되는 문제, 폼 안의 버튼이 기본값 때문에 저장을 보내는 문제 등)',
+      '타입 오류 36건을 모두 정리하고 typecheck 오류 0을 작업 완료 조건으로 고정했습니다.',
+      'CMS: 새 화면 생성, 데이터 계층 리뷰, UI 규칙 리뷰, 타입 검증을 서브에이전트로 분리하고 리뷰 에이전트는 수정 권한 없이 지적만 하도록 제한했으며, 단순 검증은 가벼운 모델에 배정했습니다.',
+      '파트너 웹앱: 페이지 리팩토링을 계획 → API 훅 전환 → 화면 분해 → 검토 4단계 에이전트로 나눴습니다. 계획과 검토는 읽기 전용으로 두고, 검토는 작업 요약이 아니라 diff와 실제 파일을 기준으로 동작 보존 여부를 판단하게 했습니다.',
+    ],
+    result: [
+      '타입 오류 36건 → 0건, 정리 과정에서 실제로 동작하지 않던 코드 8건 발견·수정',
+      '홈 화면 792줄 → 124줄, 같은 흐름으로 공지·조황·예약 상세·예약관리 화면 전환',
+      'Claude Code와 Codex가 같은 규칙과 에이전트 정의를 공유하는 작업 환경 구성',
+    ],
+    stack: [
+      { label: 'Claude Code', color: '#D97757', icon: 'anthropic' },
+      { label: 'Codex', color: '#111827' },
+      { label: 'CLAUDE.md / AGENTS.md', color: '#0F766E' },
+      { label: '서브에이전트', color: '#7C3AED' },
+    ],
+  },
 ];
 
 export interface PortfolioProject {
@@ -285,5 +315,81 @@ export const portfolioProjects: PortfolioProject[] = [
         ],
       },
     ],
+  },
+  // 자동화 파이프라인 — 사람이 개입하지 않아도 정해진 주기로 도는 AI 자동화 2건
+  {
+    title: '일일 단편소설 자동 생성 (daily-story-platform)',
+    subtitle: 'Gemini API로 매일 단편소설과 썸네일을 생성해 게시하는 자동화 파이프라인',
+    period: '2026.07 ~ 2026.09',
+    description:
+      '매일 정해진 시각에 Gemini API로 단편소설 여러 편과 썸네일을 만들어 Supabase에 저장하고, 웹에서 목록·상세·댓글로 열람하는 서비스입니다. 사람이 개입하지 않아도 매일 새 글이 쌓입니다.',
+    contribution:
+      '생성 파이프라인 설계와 운영, 열람 웹 프론트엔드를 맡았고 NestJS API는 AI 도구의 도움을 받아 구현했습니다.',
+    repositoryUrl: 'https://github.com/songcs0329/daily-story-platform',
+    demoUrl: 'https://daily-story-platform-web-delta.vercel.app/posts',
+    stack: [
+      { label: 'Gemini API', color: '#8E75B2', icon: 'googlegemini' },
+      { label: 'Google Apps Script', color: '#4285F4', icon: 'googleappsscript' },
+      { label: 'React 19', color: '#61DAFB', icon: 'react' },
+      { label: 'Vite', color: '#646CFF', icon: 'vite' },
+      { label: 'TanStack Query', color: '#FF4154', icon: 'reactquery' },
+      { label: 'Zustand', color: '#7C5C4A' },
+      { label: 'NestJS', color: '#E0234E', icon: 'nestjs' },
+      { label: 'Supabase', color: '#3FCF8E', icon: 'supabase' },
+    ],
+    highlights: [
+      '매일 N편 생성 — 장르는 genres 테이블에서 랜덤 선택, 텍스트와 썸네일을 함께 생성',
+      '텍스트·이미지 모두 여러 모델을 순서대로 시도하는 폴백 체인으로 모델별 무료 쿼터·장애에 대비',
+      '생성 중단 지점은 전부 throw해 Apps Script의 실패 메일로 알림 — 조용히 return하면 실패가 묻히므로 금지',
+      '무한스크롤 목록·상세·조회수, 카카오 로그인 후 자체 JWT, 댓글 작성·삭제',
+    ],
+    architecture: [
+      {
+        label: '스케줄러',
+        description: 'Google Apps Script 시간 트리거 — Gemini 호출부터 Storage 업로드, posts insert까지 직접 처리',
+      },
+      { label: '프론트엔드', description: 'Vite + React SPA (Vercel)' },
+      { label: '백엔드', description: 'AI 도구를 활용해 구현한 NestJS API (Render) — 조회·인증·댓글' },
+      { label: '데이터', description: 'Supabase Postgres · Storage' },
+    ],
+    detailSections: [],
+  },
+  {
+    title: 'Job Radar (채용 공고 자동 수집·큐레이션)',
+    subtitle: 'Claude Code 루틴으로 채용 공고를 채점·정리해 대시보드에 올리는 자동화',
+    period: '2026.06 ~ 현재',
+    description:
+      '채용 플랫폼과 자사 채용 페이지의 프론트엔드 공고를 주 3회 수집·검증하고, Claude Code 루틴이 적합도 채점·회사 브리프·지원 전략 티어를 붙여 이 사이트의 /job-radar에 올립니다.',
+    contribution:
+      '채점 기준과 역할 분담을 설계하고 수집기·병합기·대시보드를 만들었으며, 수집부터 PR 병합과 배포까지 사람 손 없이 돌아가도록 운영하고 있습니다.',
+    repositoryUrl: 'https://github.com/songcs0329/songcs-resume',
+    demoUrl: 'https://songcs0329.github.io/songcs-resume/job-radar',
+    stack: [
+      { label: 'Claude Code', color: '#D97757', icon: 'anthropic' },
+      { label: 'GitHub Actions', color: '#2088FF', icon: 'githubactions' },
+      { label: 'Python', color: '#3776AB', icon: 'python' },
+      { label: 'React 19', color: '#61DAFB', icon: 'react' },
+      { label: 'TypeScript', color: '#3178C6', icon: 'typescript' },
+      { label: 'Tailwind CSS', color: '#06B6D4', icon: 'tailwindcss' },
+    ],
+    highlights: [
+      '네트워크가 필요한 링크 검증·수집은 GitHub Actions, 판단이 필요한 채점·브리프는 Claude 루틴으로 분리 (루틴 세션은 외부 접속이 막혀 URL을 검증할 수 없기 때문)',
+      'HTTP 200과 공고 본문 확인을 통과한 URL만 적재하고, 404·마감 문구·90일 초과 공고는 자동 제거',
+      '적합도 0~100점 채점과 문샷·메인·문열기 전략 티어, 마감일·전형·코딩테스트 필터, 회사 브리프 제공',
+      'company+title 기준 중복 제거와 큐 20건 상한으로 중복·과적재 방지',
+      '큐레이션 결과는 PR로 올라가 자동 병합되고 Pages로 배포',
+    ],
+    architecture: [
+      {
+        label: '수집·검증',
+        description: 'GitHub Actions + Python 표준 라이브러리 수집기 (월·수·금), 원티드는 Mac launchd',
+      },
+      {
+        label: '큐레이션',
+        description: 'Claude Code 루틴 — raw-jobs.md를 읽어 채점·브리프 후 병합 스크립트로 jobs.json 갱신',
+      },
+      { label: '프론트엔드', description: 'Vite + React SPA, GitHub Pages' },
+    ],
+    detailSections: [],
   },
 ];
