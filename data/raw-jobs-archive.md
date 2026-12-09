@@ -1752,3 +1752,64 @@
 
 ### (주)로비고스 - [(주) 로비고스] 모바일 앱 기반 풀스택 엔지니어 경력 채용
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743196
+
+### 링크너드㈜ - [천안/아산] 제조업 프론트엔드 개발자 모집(경력 5년 이상)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50482547
+
+### ㈜모빌러그 - 디자인 역량을 가진 프론트엔드 개발자 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50338476
+
+### (주)플레이웍스 - AI 및 라이브 기반 반려동물 양육 플랫폼 프론트엔드 개발자채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771412
+
+### (주)에이치지 - (SI/SM) JAVA 웹 개발자(경력) 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769044
+
+### (주)앰진 - (주)앰진 프론트엔드 신입·경력 채용공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767247
+
+### (주)아이센스에프앤비 - [프랜차이즈 본사] 풀스택 개발자(Product Engineer) 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766602
+
+### 넥스트커리어솔루션 - [공공 스마트주차 솔루션 기업] 웹개발자 (Java/Spring)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766362
+
+### (주)에임즈인터내셔널코리아 - AI 전문 기업 클라우드 풀스택 개발자
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55765759
+
+### 탑커리어인사이트 - 중견상장사- 풀스택SW개발/MAX7천
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763825
+
+### 송암시스콤 - 프론트엔드개발자 경력
+- url: https://jumpit.saramin.co.kr/position/55746549
+
+### 블루개러지 - 프론트엔드 개발자(5~7년)
+- url: https://jumpit.saramin.co.kr/position/55708393
+
+### 블루개러지 - Software Engineer / Full Stack(9년~)
+- url: https://jumpit.saramin.co.kr/position/55708407
+
+### 블루개러지 - Software Engineer / Full Stack(3~5년)
+- url: https://jumpit.saramin.co.kr/position/55708422
+
+### 블루개러지 - 프론트엔드 개발자(2~4년)
+- url: https://jumpit.saramin.co.kr/position/55708441
+
+### 블루개러지 - Software Engineer / Full Stack(6~8년)
+- url: https://jumpit.saramin.co.kr/position/55708470
+
+### 블루개러지 - 프론트엔드 개발자(8년~)
+- url: https://jumpit.saramin.co.kr/position/55708387
+
+### 건강누리 - 웹 개발자 채용[과장]
+- url: https://jumpit.saramin.co.kr/position/55690463
+
+### 건강누리 - 웹 개발자 채용[대리]
+- url: https://jumpit.saramin.co.kr/position/55690457
+
+### 펫박스 - 프론트엔드 개발자_5년 이상
+- url: https://jumpit.saramin.co.kr/position/55687035
+
+### 펫박스 - 프론트엔드 개발자_1~4년
+- url: https://jumpit.saramin.co.kr/position/55687024
+
