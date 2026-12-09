@@ -1813,3 +1813,63 @@
 ### 펫박스 - 프론트엔드 개발자_1~4년
 - url: https://jumpit.saramin.co.kr/position/55687024
 
+
+### 산너머남촌(집반찬연구소) - 사내 FDE (시니어 풀스택 개발자)
+- url: https://www.wanted.co.kr/wd/401350
+
+### 다음 - 메일개발팀 프론트엔드(FE) 개발자 - 캘린더
+- url: https://www.wanted.co.kr/wd/402360
+
+### 문그룹 - 대구 웹 프론트엔드 개발자
+- url: https://www.wanted.co.kr/wd/402274
+
+### 씨메스로보틱스 - Frontend 개발자
+- url: https://www.wanted.co.kr/wd/402278
+
+### 문그룹 - 대구 웹서비스 초기 핵심 멤버 풀스택 개발자
+- url: https://www.wanted.co.kr/wd/395256
+
+### 에이든랩 - Full Stack Developer (React · Next.js · Go)
+- url: https://www.wanted.co.kr/wd/371243
+
+### 씨디알아이(CDRI) - 프론트엔드 개발자(Lead)
+- url: https://www.wanted.co.kr/wd/400907
+
+### 에이베러 - 풀스택 개발자 (디스터)
+- url: https://www.wanted.co.kr/wd/401842
+
+### 메이크스타 - Software Engineer (Frontend Based)
+- url: https://www.wanted.co.kr/wd/401683
+
+### 쓰리더블유 - 풀스택 개발자
+- url: https://www.wanted.co.kr/wd/392168
+
+### 호미에이아이 - Full-Stack Engineer (Backed-by Silicon Valley VC)
+- url: https://www.wanted.co.kr/wd/401603
+
+### 뉴버리스트리트 - 풀스택 개발자
+- url: https://www.wanted.co.kr/wd/400982
+
+### 이브로드캐스팅 - 3PRO 풀스택 개발자
+- url: https://www.wanted.co.kr/wd/401584
+
+### 벳칭 - Frontend Engineer - 미들(리드)
+- url: https://www.wanted.co.kr/wd/401515
+
+### 케이제로 - 프론트엔드 엔지니어
+- url: https://www.wanted.co.kr/wd/401028
+
+### 퍼플아이오 - [코오롱몰] 이커머스 웹 개발자 (7년 이상)
+- url: https://www.wanted.co.kr/wd/401359
+
+### 벤디트 - [Product Team] Full stack
+- url: https://www.wanted.co.kr/wd/401166
+
+### 엠에스오토텍 - 그룹웨어 플랫폼 풀스택 개발자(1~4년)
+- url: https://www.wanted.co.kr/wd/401025
+
+### 그래파이 - Front-end Engineer
+- url: https://www.wanted.co.kr/wd/400722
+
+### 쿠팡 - Staff Frontend Engineer (Experimentation Platform team)
+- url: https://www.wanted.co.kr/wd/400853
