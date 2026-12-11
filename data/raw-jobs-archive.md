@@ -1873,3 +1873,63 @@
 
 ### 쿠팡 - Staff Frontend Engineer (Experimentation Platform team)
 - url: https://www.wanted.co.kr/wd/400853
+
+### 현대차증권 - Web(프론트엔드) 개발 및 운영 담당자(경력) 채용
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50506476
+
+### (주)문그룹 - [대구] 웹 프론트엔드 개발자 채용 (신입·경력)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50500568
+
+### 씨앤토트플러스㈜ - [정자] SK계열사 DataHub 프론트엔드 개발(중급이상)
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50501322
+
+### ㈜아인잡 - 프론트엔드 개발자
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50493568
+
+### 주식회사리터리온(LITERION) - [국풀교육 AI연구소] 풀스택 개발자 모집(경력직)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798279
+
+### (주)솔로몬텍 - 풀스택 개발자 (Full-Stack Engineer / 5년 이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798207
+
+### 아이와이씨앤씨㈜ - [정규직] 풀스택 개발자 채용 (Java / Spring / React / Next.js
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797729
+
+### 한경정보기술(주) - Java 웹개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797438
+
+### (주)세퍼드 - 풀스택 개발자 채용  (신입/경력)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796569
+
+### 주식회사 티시스 아이티 - 서버/웹프론트엔지니어(저축은행)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795640
+
+### 주식회사 웨이브코드 - [정규직] 클리닉 웹 플랫폼 개발자 (React · Node.js · PHP)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795242
+
+### (주)플랜잇 - [플랜잇] DB·데이터·프론트엔드 개발자 경력 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794694
+
+### (주)한국클라우드 - [Project 팀] 풀스택 개발자
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794111
+
+### (주)애버커스 - (주)애버커스 Java 풀스택 개발자(React 또는 Vue) 책임급 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792951
+
+### (주)에이텐시스템 - [가족여가친화기업] 에이텐시스템 Java 웹개발자 경력 모집
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784903
+
+### (주)스마트큐브 - 웹 개발자 채용 공고(초급)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784352
+
+### (주)스마트큐브 - 웹 개발자 채용 공고(중급)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784313
+
+### (주)브리엘스홀딩스 - [정규직] 풀스택 개발자 및 관리자 경력직 채용공고
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783912
+
+### 두부 - 웹퍼블리셔/프론트엔드 개발자 채용
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783170
+
+### 씨앤토트플러스(주) - [정자] SK계열사 DataHub 프론트엔드 개발(중급이상)
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782626
