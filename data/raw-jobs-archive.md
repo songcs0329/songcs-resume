@@ -1933,3 +1933,83 @@
 
 ### 씨앤토트플러스(주) - [정자] SK계열사 DataHub 프론트엔드 개발(중급이상)
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782626
+
+### ㈜컬리 - 핀테크 프론트엔드 개발자 (결제)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50520220
+
+### ㈜플랜잇 - [플랜잇] DB·데이터·프론트엔드 개발자 경력 채용 (정규직)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50511069
+
+### 슈어테크㈜ - [카슈어] 프론트엔드 개발자 (React / 경력 3년 이상)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50452851
+
+### ㈜씨에스파이낸셜 - 프론트엔드 개발자 채용 공고
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50499528
+
+### ㈜에스씨에이아카데미광주 - [SBS아카데미 컴퓨터AIX학원 광주] 프론트엔드 강사 구인
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50383867
+
+### 서울거래 주식회사 - [서울거래] 신생 증권사(OTC) - 프론트엔드 UI/UX 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50499828
+
+### (주)지비소프트 - [지비소프트] 프론트엔드 개발자 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821201
+
+### (주)로지스틱스테크스탠다드 - 풀스택 개발자 Java/Spring Boot · 경력 5~7년차
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821044
+
+### 프라이빗에이아이(주) - 풀스택 개발자(인텔리전스)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820094
+
+### (주)필드로 - [필드로] 웹 프론트엔트 개발 엔지니어 공고
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819937
+
+### 주식회사 티시스 아이티 - 서버/웹프론트엔지니어(그룹웨어)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818903
+
+### (주)셀메이트 - 풀스택 엔지니어 / 프로덕트 엔지니어
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818075
+
+### (주)아이이에이 - [경력 9년 이상] 금융권 차세대 프로젝트 React 개발자 모집
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817989
+
+### (주)메디트릭스 - 풀스택 앱 개발자 채용 공고
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817782
+
+### 베스핀글로벌(주) - [베스핀글로벌] 풀스택 개발자(Web/App) (경력)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817161
+
+### (주)케어나인 - AI Native Full-stack Engineer
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815719
+
+### 주식회사 메가서치그룹 - [(주)셀틱스테크놀로지 (자동화 솔루션) / 풀스택 플랫폼]
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814839
+
+### (주)파운트 - [핀테크/AI/정규] Fullstack 엔지니어 (경력)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813654
+
+### (주)에스넷 - (주)에스넷 시스템 웹 개발자(강동구 파견) 채용합니다
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808657
+
+### (주)스마트프로 - 풀스택 웹 개발자(대리/과장급) 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807665
