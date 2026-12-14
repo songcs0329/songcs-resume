@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-14",
-    "total": 270
+    "total": 267
   },
   "jobs": [
     {
@@ -52,58 +52,6 @@
         "strategy": "결제 플로우 개선 수치(CVR +14.27%)와 PG 연동 경험을 전면에 배치",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50520220"
-        ]
-      }
-    },
-    {
-      "id": "carshure-react-fe-2026-12",
-      "company": "슈어테크㈜",
-      "title": "[카슈어] 프론트엔드 개발자 (React / 경력 3년 이상)",
-      "level": "미들",
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452851",
-      "location": "서울 광진구 자양동",
-      "exp": "경력 3년 이상",
-      "exp_min_years": 3,
-      "posted_date": "2026-11-30",
-      "first_seen": "2026-12-14",
-      "domains": [
-        "모빌리티"
-      ],
-      "deadline": "2027-01-28",
-      "deadline_type": "date",
-      "deadline_label": "2027-01-28",
-      "process": [
-        "지원서 검토",
-        "인성·역량 면접(1회, 동시 진행)",
-        "최종합격"
-      ],
-      "process_confirmed": true,
-      "has_codingtest": "미확인",
-      "fit_score": 68,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "React·TypeScript 스택 일치",
-        "경력 3년↑ 요건 — 연차 대비 다소 낮은 레벨 가능성",
-        "직원 50명 이하 소규모, 상세 JD 미수집"
-      ],
-      "tier": "문열기",
-      "is_new": true,
-      "brief": {
-        "company_status": "직원 50명 이하 소프트웨어 기업",
-        "verdict": "스택은 맞으나 본문 정보가 적어 도메인·수준 판단 한계",
-        "strengths": [
-          "React·TypeScript"
-        ],
-        "gaps": [
-          "상세 업무·도메인 미확인",
-          "포트폴리오 제출 필요"
-        ],
-        "pass_odds": "높음",
-        "strategy": "포트폴리오 중심으로 지원, 면접 1회로 전형이 짧음",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50452851"
         ]
       }
     },
@@ -213,59 +161,6 @@
         "strategy": "원문 상세 요건을 확인한 뒤 지원. 마감 12/21",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50506476"
-        ]
-      }
-    },
-    {
-      "id": "cntotplus-datahub-fe-2026-12",
-      "company": "씨앤토트플러스㈜",
-      "title": "[정자] SK계열사 DataHub 프론트엔드 개발(중급이상)",
-      "level": "시니어",
-      "scale": "투자정보 미확인 (비상장 SI, 사원 301~500명)",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501322",
-      "location": "경기 성남 정자 (SK계열사 상주 추정)",
-      "exp": "경력 7년↑",
-      "exp_min_years": 7,
-      "posted_date": "2026-12-08",
-      "first_seen": "2026-12-11",
-      "domains": [
-        "데이터",
-        "SI"
-      ],
-      "deadline": "2026-12-20",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-20 마감",
-      "process": [
-        "지원서 검토",
-        "인터뷰(면접)",
-        "최종합격"
-      ],
-      "process_confirmed": true,
-      "has_codingtest": "미확인",
-      "fit_score": 62,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "프리랜서 계약 형태 — 정규직 대비 감점",
-        "경력 7년↑ 요건은 충족하나 SI 파견형 프로젝트",
-        "스택·도메인 본문 미확인"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "비상장 SI(시스템 소프트웨어), 설립 16년차",
-        "verdict": "FE 단독이나 프리랜서 계약",
-        "strengths": [
-          "연차 요건 충족"
-        ],
-        "gaps": [
-          "정규직 아님",
-          "주축 강점(결제·지도·SEO)과 거리"
-        ],
-        "pass_odds": "중간",
-        "strategy": "정규직 전환 의사가 없다면 후순위",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50501322"
         ]
       }
     },
@@ -2193,54 +2088,6 @@
         ],
         "pass_odds": "중간",
         "strategy": "성능·UX 개선 성과(CVR, SEO) 중심으로 프로덕트 지향 어필",
-        "sources": [
-          "잡코리아 공고"
-        ]
-      }
-    },
-    {
-      "id": "weefun-react-fe-2026-11",
-      "company": "㈜위펀",
-      "title": "프론트엔드 개발자 (React)",
-      "level": "시니어",
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50226052",
-      "location": "서울 강남구",
-      "exp": "5년 이상",
-      "exp_min_years": 5,
-      "posted_date": "2026-10-23",
-      "first_seen": "2026-11-27",
-      "domains": [
-        "커뮤니티",
-        "콘텐츠"
-      ],
-      "deadline": null,
-      "deadline_type": "rolling",
-      "deadline_label": "상시채용",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 68,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "React 5년+ IC 포지션, 강남 근무",
-        "포털·콘텐츠·커뮤니티 업종, 301~500명 규모",
-        "공고 본문 상세 정보가 적어 판단 근거 제한적"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "포털·콘텐츠·커뮤니티 업종, 301~500명 (투자정보 미확인)",
-        "verdict": "React 중심 FE — 상세 업무 미기재",
-        "strengths": [
-          "React 5년+ 경력 부합"
-        ],
-        "gaps": [
-          "업무·스택 상세 미확인"
-        ],
-        "pass_odds": "중간",
-        "strategy": "지원 전 업무 범위·스택 확인 필요",
         "sources": [
           "잡코리아 공고"
         ]
