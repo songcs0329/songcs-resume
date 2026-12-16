@@ -2013,3 +2013,83 @@
 ### (주)스마트프로 - 풀스택 웹 개발자(대리/과장급) 채용
 
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807665
+
+### ㈜링캠 - 프론트엔드 개발자 (Next.js)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50527763
+
+### ㈜필드로 - [필드로] 웹 프론트엔드 개발자 채용 (React 또는 Vue.js / 경력 5년 이상)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50526685
+
+### ㈜소프트웍스 - [AI 기반 개발] React·TypeScript 프론트엔드 개발자 채용 (Tech Lead)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50426005
+
+### (주)지엠피아이티 - (주)지엠피아이티 제약 MES 솔루션 개발자 채용(React, C#)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837226
+
+### (주)엔티엘헬스케어 - SW 개발팀 풀스택 개발자
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836133
+
+### (주)글리티 - 마메드네(구 카카오헤어샵) 프론트엔드 개발자 채용 (React·Nex
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836094
+
+### (주)에니아소프트 - [정규직] JAVA/SPRING/PHP 웹 개발자 모집
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836055
+
+### (주)씨엔씨네트웍스 - [정규/발산]한국가스공사 React 프론트엔드·퍼블리싱(고급)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835848
+
+### (주)애자일소다 - Frontend Engineer
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835764
+
+### (주)하버맥스 - (주)하버맥스 풀스택 개발자(네트워크·서버 인프라 연계) 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835252
+
+### 싸이더스 - 전력제어 플랫폼 개발 엔지니어 (Front-end / Back-end, 경력)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835225
+
+### (주)씨엔씨네트웍스 - Java·React 또는 클라우드(AWS/Azure) 개발자 채용 [경력/과장~
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833241
+
+### 신성델타테크(주) - 신성델타테크(주) (서울) 로봇센터 프론트엔드 개발자 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831696
+
+### 씨케이파트너스 - 통신사·대기업 SI/SM 프론트엔드 개발자(React·Vue) 프리모집
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831640
+
+### (주)이트라이브 - [이트라이브] AI서비스 풀스택 개발자 정규직 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830527
+
+### (주)앰진 - (주)앰진 프론트엔드 신입·경력 채용공고
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828351
+
+### (주)넥스텝 - ㈜넥스텝 3D 웹 관제 프론트앤드 개발자 채용
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826809
+
+### 탑커리어인사이트 - 상장기업-풀스택(Node.js/React.js)SW개발 3년이상
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824822
+
+### 프라이빗테크놀로지 - 풀스택 개발자(인텔리전스)
+
+- url: https://jumpit.saramin.co.kr/position/55820094
+
+### 파이오링크 - AI 풀스택 엔지니어 채용
+
+- url: https://jumpit.saramin.co.kr/position/55770501
