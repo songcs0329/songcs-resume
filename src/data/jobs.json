@@ -1,9 +1,391 @@
 {
   "meta": {
-    "last_collected": "2026-12-14",
-    "total": 267
+    "last_collected": "2026-12-16",
+    "total": 275
   },
   "jobs": [
+    {
+      "id": "linkcam-nextjs-fe-2026-12",
+      "company": "㈜링캠",
+      "title": "프론트엔드 개발자 (Next.js)",
+      "level": "미들",
+      "scale": "투자정보 미확인 (중소기업·50명 이하)",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527763",
+      "location": "서울 구로구",
+      "exp": "경력 5년↑",
+      "exp_min_years": 5,
+      "posted_date": "2026-12-11",
+      "first_seen": "2026-12-16",
+      "domains": [
+        "SaaS"
+      ],
+      "deadline": "2026-12-24",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-24 (채용 시 마감 가능)",
+      "process": [
+        "지원서 검토",
+        "실무 면접",
+        "본사 검토",
+        "최종합격"
+      ],
+      "process_confirmed": true,
+      "has_codingtest": "미확인",
+      "fit_score": 68,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "Next.js 프론트엔드 포지션, 경력 5년↑ 요건과 부합",
+        "공고 본문 정보가 적어 도메인 적합도 판단 불가"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "응용 SW 개발·공급, 50명 이하 비상장 중소기업",
+        "verdict": "Next.js 주력 FE 단독 포지션 — 스택 일치, 상세 업무 미공개",
+        "strengths": [
+          "Next.js 경력"
+        ],
+        "gaps": [
+          "업무·도메인 정보 부족",
+          "마감 임박(12/24)"
+        ],
+        "pass_odds": "중간",
+        "strategy": "마감 임박 — 지원 의사 있으면 먼저 업무 범위 확인",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50527763"
+        ]
+      }
+    },
+    {
+      "id": "fieldro-web-fe-2026-12",
+      "company": "㈜필드로",
+      "title": "웹 프론트엔드 개발자 (React 또는 Vue.js / 경력 5년 이상)",
+      "level": "시니어",
+      "scale": "투자정보 미확인 (산업용 로봇 제조, 50명 이하)",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526685",
+      "location": "경기 군포시",
+      "exp": "경력 5년↑",
+      "exp_min_years": 5,
+      "posted_date": "2026-12-11",
+      "first_seen": "2026-12-16",
+      "domains": [
+        "로봇",
+        "제조"
+      ],
+      "deadline": "2027-01-11",
+      "deadline_type": "date",
+      "deadline_label": "2027-01-11",
+      "process": [
+        "지원서 검토",
+        "1차 면접",
+        "최종합격"
+      ],
+      "process_confirmed": true,
+      "has_codingtest": "미확인",
+      "fit_score": 62,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "React/Vue 스택 일치",
+        "로봇 제조 도메인으로 커머스·결제·지도 강점과 거리 있음",
+        "경기 군포 근무"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "산업용 로봇 제조 중소기업",
+        "verdict": "React/Vue 웹 FE — 도메인 비연관",
+        "strengths": [
+          "React/Vue 경력"
+        ],
+        "gaps": [
+          "도메인 불일치",
+          "수습 3개월"
+        ],
+        "pass_odds": "중간",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50526685"
+        ]
+      }
+    },
+    {
+      "id": "softworks-fe-techlead-2026-12",
+      "company": "㈜소프트웍스",
+      "title": "[AI 기반 개발] React·TypeScript 프론트엔드 개발자 (Tech Lead)",
+      "level": "시니어",
+      "scale": "투자정보 미확인 (51~300명 비상장)",
+      "source": "jobkorea",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50426005",
+      "location": "서울",
+      "exp": "경력 7년↑",
+      "exp_min_years": 7,
+      "posted_date": "2026-11-24",
+      "first_seen": "2026-12-16",
+      "domains": [
+        "SI"
+      ],
+      "deadline": "2026-12-24",
+      "deadline_type": "date",
+      "deadline_label": "2026-12-24",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "React·TypeScript 일치",
+        "Tech Lead 직책 -10점",
+        "솔루션·SI 성격, 아키텍처 리드 비중"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "솔루션·SI 업종 중소기업",
+        "verdict": "리드 겸 IC — 공통·아키텍처 설계 역할, 경력 7년↑ 요건",
+        "strengths": [
+          "React·TS",
+          "아키텍처 경험 어필 가능"
+        ],
+        "gaps": [
+          "SI 성향",
+          "리드 직책"
+        ],
+        "pass_odds": "중간",
+        "strategy": "리드 역할 범위 확인 후 판단",
+        "sources": [
+          "https://www.jobkorea.co.kr/Recruit/GI_Read/50426005"
+        ]
+      }
+    },
+    {
+      "id": "glitty-mamedne-fe-2026-12",
+      "company": "(주)글리티",
+      "title": "마메드네(구 카카오헤어샵) 프론트엔드 개발자 (React·Next)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836094",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "domains": [
+        "O2O",
+        "커머스",
+        "예약"
+      ],
+      "deadline": null,
+      "deadline_type": "unknown",
+      "deadline_label": "D-30 (사람인 표기)",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 76,
+      "fit_tier": "상",
+      "fit_reasons": [
+        "React·Next 스택 및 뷰티 예약 O2O 버티컬 — 결제·주문 플로우 강점과 연결",
+        "본문 상세 미확인(제목 기준 판단)"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "카카오헤어샵에서 독립한 뷰티 예약 서비스(투자정보 미확인)",
+        "verdict": "IC 프론트엔드, 스택 일치 — 요건은 본문 확인 필요",
+        "strengths": [
+          "React·Next",
+          "결제·예약 플로우 경험"
+        ],
+        "gaps": [
+          "세부 요건 미확인"
+        ],
+        "pass_odds": "중간",
+        "strategy": "공고 원문에서 경력 요건·업무 확인 후 지원",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836094"
+        ]
+      }
+    },
+    {
+      "id": "cncnetworks-kogas-react-2026-12",
+      "company": "(주)씨엔씨네트웍스",
+      "title": "[정규/발산]한국가스공사 React 프론트엔드·퍼블리싱(고급)",
+      "level": "시니어",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835848",
+      "location": "서울 강서구 발산",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "domains": [
+        "SI",
+        "공공"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "채용시 마감",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 50,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "React 일치",
+        "고객사 상주 SI·퍼블리싱 성격으로 강점 도메인과 거리 큼"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "SI 업체, 공공(한국가스공사) 파견 프로젝트",
+        "verdict": "SI 상주 FE — 제품 개발 성향과 다름",
+        "strengths": [
+          "React"
+        ],
+        "gaps": [
+          "SI 상주",
+          "퍼블리싱 비중"
+        ],
+        "pass_odds": "중간",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835848"
+        ]
+      }
+    },
+    {
+      "id": "agilesoda-fe-2026-12",
+      "company": "(주)애자일소다",
+      "title": "Frontend Engineer",
+      "level": "미들",
+      "scale": "투자정보 미확인 (AI 솔루션 기업, 알려진 범위 외 추측 안 함)",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835764",
+      "location": "미확인",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "domains": [
+        "AI"
+      ],
+      "deadline": null,
+      "deadline_type": "unknown",
+      "deadline_label": "D-60 (사람인 표기)",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 68,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "Frontend Engineer IC 포지션",
+        "본문 상세 미확인(제목 기준)",
+        "AI 솔루션 B2B 도메인은 강점 도메인과 다소 거리"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "AI 솔루션 기업",
+        "verdict": "FE 전담 IC 포지션 — 요건 본문 확인 필요",
+        "strengths": [
+          "FE 전담"
+        ],
+        "gaps": [
+          "도메인 거리",
+          "세부 요건 미확인"
+        ],
+        "pass_odds": "중간",
+        "strategy": "원문 확인 후 지원 여부 결정",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835764"
+        ]
+      }
+    },
+    {
+      "id": "shinsung-delta-robot-fe-2026-12",
+      "company": "신성델타테크(주)",
+      "title": "(서울) 로봇센터 프론트엔드 개발자",
+      "level": "미들",
+      "scale": "상장사 계열(대기업 자동 문샷 기준 확인 불가) — 투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831696",
+      "location": "서울",
+      "exp": "미확인",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "domains": [
+        "로봇"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "채용시 마감",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 58,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "프론트엔드 포지션이나 로봇 도메인",
+        "본문 상세 미확인"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인",
+        "verdict": "로봇센터 FE — 도메인 비연관",
+        "strengths": [
+          "FE 전담"
+        ],
+        "gaps": [
+          "도메인 불일치",
+          "요건 미확인"
+        ],
+        "pass_odds": "중간",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831696"
+        ]
+      }
+    },
+    {
+      "id": "mgene-fe-2026-12",
+      "company": "(주)앰진",
+      "title": "프론트엔드 신입·경력 채용",
+      "level": "주니어",
+      "scale": "투자정보 미확인",
+      "source": "saramin",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828351",
+      "location": "미확인",
+      "exp": "신입·경력",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16",
+      "domains": [],
+      "deadline": null,
+      "deadline_type": "unknown",
+      "deadline_label": "D-7 (사람인 표기)",
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 45,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "신입·경력 동시 모집으로 시니어 포지션 아닐 가능성",
+        "본문 상세 미확인, 마감 임박"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인",
+        "verdict": "주니어 포함 모집 — 낮은 우선순위",
+        "strengths": [],
+        "gaps": [
+          "시니어 레벨 불일치"
+        ],
+        "pass_odds": "낮음",
+        "strategy": "우선순위 낮음",
+        "sources": [
+          "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828351"
+        ]
+      }
+    },
     {
       "id": "kurly-fintech-fe-2026-12",
       "company": "㈜컬리",
@@ -36,7 +418,7 @@
         "관리 직책 아님(IC)"
       ],
       "tier": "문샷",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "이커머스 비상장 중견기업, 투자 규모 큼(세부 금액 미확인)",
         "verdict": "결제 도메인 FE — 주축 강점 1번과 정면 일치. 본문에 상세 업무·우대사항은 수집되지 않음",
@@ -90,7 +472,7 @@
         "상세 JD 미수집으로 스택 확인 불가"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "신생 증권사(OTC), 직원 50명 이하",
         "verdict": "금융 FE 경험 확장 가능하나 계약직 시작 조건과 스택 정보 부족",
