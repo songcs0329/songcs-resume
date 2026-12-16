@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-16",
-    "total": 275
+    "total": 274
   },
   "jobs": [
     {
@@ -7196,55 +7196,6 @@
         ],
         "pass_odds": "중간",
         "strategy": "PG 연동 및 결제 CVR 개선 경험을 인증/결제 플랫폼 서비스 경험으로 매핑해 강조",
-        "sources": []
-      }
-    },
-    {
-      "id": "deepauto-frontend-engineer-2026-09",
-      "company": "딥오토 (DeepAuto.ai)",
-      "title": "Frontend Engineer",
-      "level": "미들",
-      "scale": "Pre-A",
-      "source": "wanted",
-      "url": "https://www.wanted.co.kr/wd/293288",
-      "location": "서울 강남구",
-      "exp": "4년 이상",
-      "exp_min_years": 4,
-      "posted_date": null,
-      "first_seen": "2026-09-18",
-      "domains": [
-        "AI",
-        "SaaS"
-      ],
-      "deadline": null,
-      "deadline_type": "rolling",
-      "deadline_label": "상시채용",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 72,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "Next.js/React/Tailwind/TanStack Query 기술스택 완전 일치",
-        "Pre-A 초기 스타트업으로 안정성 낮음",
-        "이커머스·결제·지도 도메인과 무관한 AI SaaS 제품"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "KAIST AI대학원 교수 창업, Pre-A 단계 GenAI 스타트업",
-        "verdict": "순수 FE 포지션, 백엔드(FastAPI)는 별도 스택으로 명시되어 풀스택 요구 아님",
-        "strengths": [
-          "Next.js/React/Tailwind/TanStack Query 스택 완전 일치",
-          "소규모 조직에서 빠른 의사결정 및 제품 개발 경험"
-        ],
-        "gaps": [
-          "AI/SaaS 도메인 경험 부재",
-          "Pre-A 단계로 조직 안정성 낮음",
-          "영어 기술문서 독해 요구"
-        ],
-        "pass_odds": "중간",
-        "strategy": "빠른 프로덕트 개발 경험과 최신 React 생태계 활용 역량 강조",
         "sources": []
       }
     },
