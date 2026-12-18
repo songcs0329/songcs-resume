@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_collected": "2026-12-16",
-    "total": 274
+    "total": 273
   },
   "jobs": [
     {
@@ -1738,49 +1738,6 @@
         "strategy": "지원 전 JD에서 WebGL/3D 비중 확인",
         "sources": [
           "https://www.jobkorea.co.kr/Recruit/GI_Read/50446402"
-        ]
-      }
-    },
-    {
-      "id": "hivelab-fe-2026-12",
-      "company": "하이브랩",
-      "title": "[하이브랩] 프론트엔드 개발자 채용 (6년차 이상)",
-      "level": "시니어",
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50372432",
-      "location": "경기 성남시 분당구 삼평동",
-      "exp": "경력 6년 이상",
-      "exp_min_years": 6,
-      "posted_date": null,
-      "first_seen": "2026-12-02",
-      "domains": [
-        "웹에이전시"
-      ],
-      "deadline": "2026-12-16",
-      "deadline_type": "date",
-      "deadline_label": "~12/16",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 58,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "경력 6년+ 부합",
-        "웹에이전시 — GSAP·framer 등 인터랙션 위주로 커머스·결제 강점과 거리",
-        "판교 근무"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "투자정보 미확인 (공고 본문에 상세 정보 없음)",
-        "verdict": "스킬이 GSAP·framer·Lighthouse로 인터랙션·성능 중심 에이전시 FE",
-        "strengths": "SEO·성능(Lighthouse) 경험 연결",
-        "gaps": "에이전시 프로젝트성 업무, 도메인 연속성 낮음",
-        "pass_odds": "중간",
-        "strategy": "성능·SEO 개선 성과 중심으로 어필",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50372432"
         ]
       }
     },
