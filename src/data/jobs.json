@@ -1,61 +1,9 @@
 {
   "meta": {
     "last_collected": "2026-12-16",
-    "total": 268
+    "total": 266
   },
   "jobs": [
-    {
-      "id": "linkcam-nextjs-fe-2026-12",
-      "company": "㈜링캠",
-      "title": "프론트엔드 개발자 (Next.js)",
-      "level": "미들",
-      "scale": "투자정보 미확인 (중소기업·50명 이하)",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527763",
-      "location": "서울 구로구",
-      "exp": "경력 5년↑",
-      "exp_min_years": 5,
-      "posted_date": "2026-12-11",
-      "first_seen": "2026-12-16",
-      "domains": [
-        "SaaS"
-      ],
-      "deadline": "2026-12-24",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-24 (채용 시 마감 가능)",
-      "process": [
-        "지원서 검토",
-        "실무 면접",
-        "본사 검토",
-        "최종합격"
-      ],
-      "process_confirmed": true,
-      "has_codingtest": "미확인",
-      "fit_score": 68,
-      "fit_tier": "중",
-      "fit_reasons": [
-        "Next.js 프론트엔드 포지션, 경력 5년↑ 요건과 부합",
-        "공고 본문 정보가 적어 도메인 적합도 판단 불가"
-      ],
-      "tier": "문열기",
-      "is_new": true,
-      "brief": {
-        "company_status": "응용 SW 개발·공급, 50명 이하 비상장 중소기업",
-        "verdict": "Next.js 주력 FE 단독 포지션 — 스택 일치, 상세 업무 미공개",
-        "strengths": [
-          "Next.js 경력"
-        ],
-        "gaps": [
-          "업무·도메인 정보 부족",
-          "마감 임박(12/24)"
-        ],
-        "pass_odds": "중간",
-        "strategy": "마감 임박 — 지원 의사 있으면 먼저 업무 범위 확인",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50527763"
-        ]
-      }
-    },
     {
       "id": "fieldro-web-fe-2026-12",
       "company": "㈜필드로",
@@ -1897,54 +1845,6 @@
         "strategy": "지원 우선순위 낮음",
         "sources": [
           "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701332"
-        ]
-      }
-    },
-    {
-      "id": "current-fe-2026-11",
-      "company": "커런트닷컴퍼니",
-      "title": "프론트엔드 개발자 채용",
-      "level": null,
-      "scale": "투자정보 미확인",
-      "source": "jobkorea",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421918",
-      "location": "서울 강남구 신사동",
-      "exp": "경력 3년+",
-      "exp_min_years": 3,
-      "posted_date": "2026-11-24",
-      "first_seen": "2026-11-30",
-      "domains": [
-        "웹",
-        "모바일·APP"
-      ],
-      "deadline": "2026-12-24",
-      "deadline_type": "date",
-      "deadline_label": "2026-12-24",
-      "process": [],
-      "process_confirmed": false,
-      "has_codingtest": "미확인",
-      "fit_score": 55,
-      "fit_tier": "하",
-      "fit_reasons": [
-        "서비스 기획·디자인·개발 전천후 경험 우대 — 순수 FE와 거리",
-        "연봉 3,600만원 이상으로 경력 대비 낮음"
-      ],
-      "tier": "문열기",
-      "is_new": false,
-      "brief": {
-        "company_status": "50명 이하 벤처기업(비상장)",
-        "verdict": "FE 중심이나 기획 겸업 성격, 스킬에 Claude Code 언급",
-        "strengths": [
-          "모바일/APP 서비스 도메인"
-        ],
-        "gaps": [
-          "연봉 하방 낮음",
-          "기획 병행"
-        ],
-        "pass_odds": "높음",
-        "strategy": "연봉 협의 가능성 확인 후 판단",
-        "sources": [
-          "https://www.jobkorea.co.kr/Recruit/GI_Read/50421918"
         ]
       }
     },
