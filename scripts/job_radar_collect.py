@@ -315,6 +315,18 @@ def looks_like_fe(title):
     return any(k in low for k in FE_KEYWORDS)
 
 
+def detail_text(url, page):
+    """공고 본문 텍스트. 사람인은 상세 내용이 iframe(view-detail)에 있어 메인 페이지엔 메뉴뿐이다."""
+    m = re.search(r"saramin\.co\.kr/zf_user/jobs/relay/view\?.*?rec_idx=(\d+)", url)
+    if not m:
+        return strip_tags(page)[:2500]
+    status, detail = fetch(
+        f"https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx={m[1]}&rec_seq=0&view_type=list",
+        retries=1)
+    text = strip_tags(detail)[:2500] if status == 200 else ""
+    return text if len(text) >= 200 else ""
+
+
 def verify_and_pack(cand, source_label, known_urls):
     """후보 1건을 실제로 열어보고 통과하면 적재용 dict를 만든다. 실패하면 None."""
     if cand["url"] in known_urls:
@@ -325,13 +337,17 @@ def verify_and_pack(cand, source_label, known_urls):
     title = cand.get("title") or page_title(page)
     if not looks_like_fe(title):
         return None
+    text = detail_text(cand["url"], page)
+    if not text:
+        print(f"    [본문 없음] 건너뜀 — {cand['url'][:80]}")
+        return None
     known_urls.add(cand["url"])
     entry = {
         "company": cand["company"],
         "title": title,
         "url": cand["url"],
         "source": source_label,
-        "text": strip_tags(page)[:2500],
+        "text": text,
     }
     if cand.get("deadline"):
         entry["deadline"] = cand["deadline"]
