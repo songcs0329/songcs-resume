@@ -2093,3 +2093,83 @@
 ### 파이오링크 - AI 풀스택 엔지니어 채용
 
 - url: https://jumpit.saramin.co.kr/position/55770501
+
+### ㈜투비소프트 - [투비소프트] 자사 이커머스 쇼핑몰 프론트엔드 개발 경력직 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50533399
+
+### 핀다 - [핀다] 웹프론트엔드 엔지니어
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50573395
+
+### ㈜인투소프트 - (주)인투소프트 프론트엔드 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50556334
+
+### ㈜포스타입 - [신입/경력] 프론트엔드 엔지니어
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50556253
+
+### ㈜타인에이아이 - 프론트엔드 엔지니어
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50543925
+
+### ㈜온블록 - [온블록]블록체인 프론트엔드 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50583870
+
+### 아타드㈜(ATAD Corp. - 프론트엔드 개발자
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50582234
+
+### ㈜지에스엘티 - (주)지에스엘티 프론트앤드 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50538266
+
+### ㈜혜성정보시스템 - 프론트엔드 웹 개발자 모집 공고
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50597138
+
+### ㈜산타 - [산타] AI 활용 프론트엔드 경력직 개발자 (부산)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50576972
+
+### ㈜이젠컴퓨터아카데미안산 - 생성형AI, UXUI, 웹디자인, 프론트엔드 강사님 모십니다.(이젠아카데미)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50596458
+
+### NPLEY(엔플레이) - [NPLEY 엔플레이] AI 프로덕트 빌더 모집 (개발·프론트엔드)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50531259
+
+### 타라소프트㈜ - 타라소프트(주) Vue3 / Nuxt3 프론트엔드 개발자 채용 (신입/경력)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50563123
+
+### ㈜스카이앤드 - UI/UX 디자인 및 프론트앤드 개발자 채용공고
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50580889
+
+### ㈜더웹스타일 - REACT, VUE, Python, AI  프런트앤드/백앤드 JAVA개발자 모집
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50524762
+
+### 이젠아카데미컴퓨터학원 - [이젠아카데미인천] AI UI/UX 디자인 및 프론트엔드 실무 강의 강사 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50455011
+
+### ㈜가연아이앤씨 - WEB 프론트앤드(UI/UX)/JAVA 솔루션 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50586836
+
+### 피에이치제이팩토리(PHJFactory) - 피에이치제이팩토리(PHJFactory)에서 풀스택 개발자 모시고 있어요
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940349
+
+### 주식회사여기쏘 - [여기쏘] 프론트엔드 개발자 (웹/앱, 경력 3년 이상)
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55939582
+
+### (주)앰진 - (주)앰진 프론트엔드 신입·경력 채용공고
+
+- url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55937649
