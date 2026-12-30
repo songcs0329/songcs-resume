@@ -1,9 +1,365 @@
 {
   "meta": {
-    "last_collected": "2026-12-28",
-    "total": 269
+    "last_collected": "2026-12-30",
+    "total": 277
   },
   "jobs": [
+    {
+      "id": "tossplace-fe-platform-2026-12",
+      "company": "토스플레이스",
+      "title": "Frontend Platform Engineer",
+      "level": null,
+      "scale": "토스 계열 (대형 투자 유치·상장 전 유니콘 계열)",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/403946",
+      "location": "서울 서초구",
+      "exp": "경력 명시 없음",
+      "exp_min_years": null,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "POS",
+        "플랫폼",
+        "웹뷰"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 76,
+      "fit_tier": "상",
+      "fit_reasons": [
+        "멀티 플랫폼(Win/mac/Android/iOS) 하이브리드 FE — 웹뷰·네이티브 브릿지 경험과 연결",
+        "결제 단말(POS) 도메인, 결제 이해도 활용 가능",
+        "플랫폼/DX 중심 업무라 커머스 CVR 성과와는 거리 → 소폭 하향"
+      ],
+      "tier": "문샷",
+      "is_new": true,
+      "brief": {
+        "company_status": "토스 계열 POS·결제 단말 사업",
+        "verdict": "IC 플랫폼 포지션, 관리 직책 없음. MFA·모노레포 경험 필요",
+        "strengths": [
+          "네이티브 브릿지 상태 동기화",
+          "결제 도메인 이해"
+        ],
+        "gaps": [
+          "MFA·배포 파이프라인 설계 경험 어필 필요"
+        ],
+        "pass_odds": "중간",
+        "strategy": "웹뷰·브릿지 구조 설계 경험을 플랫폼 관점으로 재구성"
+      }
+    },
+    {
+      "id": "dukkebi-apartner-fe-2026-12",
+      "company": "두꺼비세상",
+      "title": "아파트너 솔루션 프론트엔드 개발자",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/402786",
+      "location": "서울 구로구",
+      "exp": "3년 이상",
+      "exp_min_years": 3,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "결제",
+        "예약",
+        "프롭테크"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 77,
+      "fit_tier": "상",
+      "fit_reasons": [
+        "커뮤니티 시설 예약·이용·결제 플로우 FE — 결제 플로우 경험 직접 활용",
+        "React/Next.js/Tailwind 스택 완전 일치",
+        "3년 이상 요건 대비 경력 과다 가능성"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "주차·출입·예약 솔루션 (투자정보 미확인)",
+        "verdict": "스택·도메인 적합, 시니어 대비 레벨 낮을 수 있음",
+        "strengths": [
+          "예약·결제 플로우",
+          "Next.js·Tailwind"
+        ],
+        "gaps": [
+          "레벨 미스매치 가능성"
+        ],
+        "pass_odds": "높음",
+        "strategy": "디자인 시스템·성능 최적화 리딩 경험 강조"
+      }
+    },
+    {
+      "id": "spekter-fe-2026-12",
+      "company": "스펙터",
+      "title": "[2년~7년] Frontend Engineer (React / Nextjs)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/350601",
+      "location": "서울",
+      "exp": "2~7년",
+      "exp_min_years": 2,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "B2B SaaS",
+        "AI"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 74,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "Next.js·TanStack Query·Zustand·Tailwind 스택 일치",
+        "결제·지도 등 주축 도메인과는 거리 있는 B2B SaaS",
+        "경력 상한 7년 — 지원 가능하나 상한선"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "B2B SaaS, 투자정보 미확인",
+        "verdict": "스택 적합, 도메인 연관 낮음",
+        "strengths": [
+          "상태관리 스택 일치",
+          "성능 최적화"
+        ],
+        "gaps": [
+          "B2B SaaS·모노레포 경험"
+        ],
+        "pass_odds": "중간",
+        "strategy": "성능·SEO 개선 사례 중심"
+      }
+    },
+    {
+      "id": "circle-product-eng-2026-12",
+      "company": "디써클",
+      "title": "Product Engineer (Frontend Focus)",
+      "level": null,
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/402677",
+      "location": "서울",
+      "exp": "3년 이상",
+      "exp_min_years": 3,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "풀스택",
+        "SEO",
+        "AI"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 66,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "Next.js+TS 중심에 SEO·렌더링 성능 개선 업무 — SEO 강점 연결",
+        "Kotlin 백엔드까지 포함 — BE 비중 있는 풀스택 -10점",
+        "AI 하네스·테스트 체계 구축 요구 다수"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "RnDcircle 운영, 투자정보 미확인",
+        "verdict": "FE 6 : BE 4 추정 — Kotlin BE 직접 개발 포함으로 -10",
+        "strengths": [
+          "SEO",
+          "디자인 시스템"
+        ],
+        "gaps": [
+          "Kotlin BE",
+          "테스트 자동화 체계",
+          "AI 하네스"
+        ],
+        "pass_odds": "낮음",
+        "strategy": "FE 비중 확인 후 지원 여부 결정"
+      }
+    },
+    {
+      "id": "infoyou-design-eng-2026-12",
+      "company": "인포유앤컴퍼니",
+      "title": "AI Product Design Engineer (Frontend)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/405430",
+      "location": "서울 성동구",
+      "exp": "3-10년",
+      "exp_min_years": 3,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "AI",
+        "디자인시스템"
+      ],
+      "deadline": "2027-02-28",
+      "deadline_type": "date",
+      "deadline_label": "2027-02-28",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 70,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "React/TS + 디자인 시스템 구축 — 스택 적합",
+        "Figma 시안 직접 제작·SSE 스트리밍 화면 경험 요구는 약점",
+        "커머스·결제 도메인과 무관"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "데이터·AI 전문기업, 투자정보 미확인",
+        "verdict": "FE 중심 IC, 도메인 거리",
+        "strengths": [
+          "디자인 시스템",
+          "React/TS"
+        ],
+        "gaps": [
+          "Figma 포트폴리오",
+          "SSE/LLM 연동"
+        ],
+        "pass_odds": "중간",
+        "strategy": "디자인 시스템 사례와 AI 도구 활용 강조"
+      }
+    },
+    {
+      "id": "currentcompany-product-fe-2026-12",
+      "company": "커런트닷컴퍼니",
+      "title": "Product Engineer (프론트 개발자)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/403270",
+      "location": "서울 강남구",
+      "exp": "3년 이상",
+      "exp_min_years": 3,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "모빌리티",
+        "결제",
+        "웹뷰"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 72,
+      "fit_tier": "중",
+      "fit_reasons": [
+        "예매·결제·QR 모바일 웹(React) — 결제 플로우 경험 연결",
+        "React Native 앱 유지보수 병행 — 네이티브 비중 일부",
+        "레벨은 낮은 편"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "모빌리티 서비스, 투자정보 미확인",
+        "verdict": "웹 + RN 혼합 FE, 결제 영향 기능 포함",
+        "strengths": [
+          "결제 플로우",
+          "모바일 웹"
+        ],
+        "gaps": [
+          "RN 경험 확인 필요"
+        ],
+        "pass_odds": "높음",
+        "strategy": "결제·웹뷰 경험 강조"
+      }
+    },
+    {
+      "id": "zooming-amhs-fe-2026-12",
+      "company": "주밍코리아",
+      "title": "반도체·스마트팩토리 물류 제어 S/W 프론트 개발자(React)",
+      "level": "미들",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/306477",
+      "location": "서울 강서구",
+      "exp": "2년 이상",
+      "exp_min_years": 2,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "제조",
+        "관제"
+      ],
+      "deadline": "2027-02-28",
+      "deadline_type": "date",
+      "deadline_label": "2027-02-28",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 55,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "React FE이나 반도체 제어 GUI로 도메인 거리 큼",
+        "경력 요건 낮아 레벨 미스매치"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인",
+        "verdict": "도메인 불일치",
+        "pass_odds": "낮음"
+      }
+    },
+    {
+      "id": "konic-fe-2026-12",
+      "company": "코닉오토메이션",
+      "title": "프론트엔드 개발자",
+      "level": "주니어",
+      "scale": "투자정보 미확인",
+      "source": "wanted",
+      "url": "https://www.wanted.co.kr/wd/403915",
+      "location": "경기 화성시",
+      "exp": "2년 이상",
+      "exp_min_years": 2,
+      "posted_date": null,
+      "first_seen": "2026-12-30",
+      "domains": [
+        "제조"
+      ],
+      "deadline": null,
+      "deadline_type": "rolling",
+      "deadline_label": "상시채용",
+      "process": [],
+      "process_confirmed": false,
+      "has_codingtest": "미확인",
+      "fit_score": 48,
+      "fit_tier": "하",
+      "fit_reasons": [
+        "Vue 기반 제조 UI, 2년 이상 요건으로 레벨 낮음",
+        "주축 도메인과 무관"
+      ],
+      "tier": "문열기",
+      "is_new": true,
+      "brief": {
+        "company_status": "투자정보 미확인",
+        "verdict": "레벨·도메인 불일치",
+        "pass_odds": "낮음"
+      }
+    },
     {
       "id": "finda-fe-2026-12",
       "company": "핀다",
@@ -33,7 +389,7 @@
         "본문에 상세 요건 없음 — 추정 최소화"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 51~300명",
         "verdict": "본문에 업무·자격 상세 없음 — 직책 감점 없음",
@@ -78,7 +434,7 @@
         "신입/경력 통합 공고 — 연차 요건 낮음, 직책 감점 없음"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 51~300명",
         "verdict": "FE 전담 포지션",
@@ -122,7 +478,7 @@
         "경력무관 공고 — 시니어 포지셔닝 불명확"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
@@ -171,7 +527,7 @@
         "경력 3년↑ — 시니어 포지셔닝 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
@@ -220,7 +576,7 @@
         "경력 7년↑ 충족하나 용인 근무"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
@@ -267,7 +623,7 @@
         "경력 3년↑ — 시니어 포지셔닝 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
@@ -316,7 +672,7 @@
         "경력 3년↑ — 시니어 포지셔닝 약함"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
@@ -364,7 +720,7 @@
         "신입 포함 공고 — 시니어 대우 불명확"
       ],
       "tier": "문열기",
-      "is_new": true,
+      "is_new": false,
       "brief": {
         "company_status": "비상장 50명 이하",
         "verdict": "FE 전담",
