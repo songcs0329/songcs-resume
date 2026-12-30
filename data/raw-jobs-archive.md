@@ -2173,3 +2173,83 @@
 ### (주)앰진 - (주)앰진 프론트엔드 신입·경력 채용공고
 
 - url: https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55937649
+
+### 인포유앤컴퍼니 - AI Product Design Engineer (Frontend)
+
+- url: https://www.wanted.co.kr/wd/405430
+
+### 인포유앤컴퍼니 - AI Forward Deployed Engineer (Full-stack)
+
+- url: https://www.wanted.co.kr/wd/405394
+
+### 스펙터 - [2년~7년] Frontend Engineer (React / Nextjs)
+
+- url: https://www.wanted.co.kr/wd/350601
+
+### 디플래닉스(Dplanex) - Product Engineer (Frontend-leaning)
+
+- url: https://www.wanted.co.kr/wd/403959
+
+### 구도데이터랩 - 데이터 플랫폼 풀스택 개발자(3-5년)
+
+- url: https://www.wanted.co.kr/wd/404712
+
+### 준컴퍼니 - [신차연구소 카랩] AI 활용 풀스택 개발자
+
+- url: https://www.wanted.co.kr/wd/404404
+
+### 디써클 - Product Engineer (Frontend Focus)
+
+- url: https://www.wanted.co.kr/wd/402677
+
+### 서브원 - Full Stack Engineer
+
+- url: https://www.wanted.co.kr/wd/404184
+
+### 토스플레이스 - Frontend Platform Engineer
+
+- url: https://www.wanted.co.kr/wd/403946
+
+### 하이앤드 - 풀스택 개발자 (5년 이상)
+
+- url: https://www.wanted.co.kr/wd/403965
+
+### 커넥트웨이브 - [커넥트파이낸스] Full Stack Engineer
+
+- url: https://www.wanted.co.kr/wd/403938
+
+### 코닉오토메이션 - 프론트엔드 개발자
+
+- url: https://www.wanted.co.kr/wd/403915
+
+### 애자일소다 - Frontend Engineer
+
+- url: https://www.wanted.co.kr/wd/403306
+
+### 커런트닷컴퍼니 - Product Engineer (프론트 개발자)
+
+- url: https://www.wanted.co.kr/wd/403270
+
+### 프라이빗에이아이 - 풀스택 개발자 (Full-Stack Developer)
+
+- url: https://www.wanted.co.kr/wd/403289
+
+### 주밍코리아 - 반도체·스마트팩토리 물류 제어 S/W 프론트 개발자(React)
+
+- url: https://www.wanted.co.kr/wd/306477
+
+### 티시스아이티 - 서버/웹프론트엔지니어_그룹웨어(4~8년)
+
+- url: https://www.wanted.co.kr/wd/403049
+
+### 리드마이사주 - 풀스택 개발자
+
+- url: https://www.wanted.co.kr/wd/400318
+
+### 두꺼비세상 - 아파트너 솔루션 프론트엔드 개발자
+
+- url: https://www.wanted.co.kr/wd/402786
+
+### 컬리 - 핀테크 프론트엔드 개발자 (결제)
+
+- url: https://www.wanted.co.kr/wd/356194
