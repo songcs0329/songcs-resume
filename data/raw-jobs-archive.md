@@ -2253,3 +2253,83 @@
 ### 컬리 - 핀테크 프론트엔드 개발자 (결제)
 
 - url: https://www.wanted.co.kr/wd/356194
+
+### ㈜투비소프트 - [투비소프트] 자사 이커머스 쇼핑몰 프론트엔드 개발 경력직 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50606833
+
+### ㈜에이아이데이타 - [AI-DATA][경력] 프론트엔드 개발자 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50604291
+
+### ㈜디스트릭트코리아 - [디스트릭트] 프론트엔드 엔지니어 (Web · App) 담당 채용
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50604051
+
+### ㈜여기쏘 - [여기쏘] 프론트엔드 개발자 (웹/앱, 경력 3년 이상)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50603151
+
+### ㈜마이플랫 - [명동/프리랜서] 프론트엔드(vue) 모집
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50612506
+
+### 탑스커뮤니케이션㈜ - 프론트엔드 개발자 모집(신입, 경력) - 탑스커뮤니케이션(주)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50606023
+
+### 칵테일아이오(주) - [칵테일아이오] React 프론트엔드 개발자 채용(3년-5년)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50606984
+
+### ㈜카이로스디앤디 - [카이로스D&D] WEB(백앤드/프론트앤드) 개발자 채용 (정규직/프리랜서)
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50606201
+
+### ㈜앰진 - (주)앰진 웹 프론트엔드 신입·경력 채용공고
+
+- url: https://www.jobkorea.co.kr/Recruit/GI_Read/50601771
+
+### 건강누리 - 웹 개발자 채용[과장]
+
+- url: https://jumpit.saramin.co.kr/position/55955510
+
+### 건강누리 - 웹 개발자 채용[대리]
+
+- url: https://jumpit.saramin.co.kr/position/55955503
+
+### 아인잡 - 프론트엔드 개발자 (경력)
+
+- url: https://jumpit.saramin.co.kr/position/55912537
+
+### 코닉오토메이션 - 프론트엔드 개발자 경력 채용
+
+- url: https://jumpit.saramin.co.kr/position/55868081
+
+### 텐빌리언 - 프론트엔드 개발 경력 (6~9년)
+
+- url: https://jumpit.saramin.co.kr/position/55867328
+
+### 텐빌리언 - 프론트엔드 개발 경력 (2~5년)
+
+- url: https://jumpit.saramin.co.kr/position/55867323
+
+### 톤28 - 시니어 풀스택 개발자 (Senior Full-Stack Engineer)
+
+- url: https://jumpit.saramin.co.kr/position/55815555
+
+### 오투플러스 - 프론트엔드 개발자
+
+- url: https://jumpit.saramin.co.kr/position/55813731
+
+### 티시스아이티 - 서버/웹프론트엔지니어(그룹웨어)
+
+- url: https://jumpit.saramin.co.kr/position/55818903
+
+### 핀다 - [핀다] 웹프론트엔드 엔지니어
+
+- url: https://jumpit.saramin.co.kr/position/55797579
+
+### 티시스아이티 - 서버/웹프론트엔지니어(저축은행)
+
+- url: https://jumpit.saramin.co.kr/position/55795640
